@@ -144,9 +144,9 @@
         "Check in, nap, easy dinner"
       ],
       "places": [
-        "hkg",
+        "taipei",
         "tpe",
-        "taipei"
+        "hkg"
       ],
       "travel": [
         {
@@ -222,9 +222,9 @@
         "Night market"
       ],
       "places": [
-        "hsr",
         "pier2",
-        "kaohsiung"
+        "kaohsiung",
+        "hsr"
       ],
       "travel": [
         {
@@ -319,8 +319,8 @@
         "Evening around Dulan Sugar Factory and Dulan Beach"
       ],
       "places": [
-        "southlink",
         "jinlun",
+        "southlink",
         "railart",
         "dulansugar"
       ],
@@ -412,6 +412,7 @@
         "Land BOS 11:05 PM"
       ],
       "places": [
+        "taipei",
         "tpe",
         "hkg"
       ],

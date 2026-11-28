@@ -155,10 +155,12 @@ section { padding: 40px 0 6px; }
 .mk-base { background: #fff; border-radius: 999px; padding: 3px 9px 3px 3px; font: 700 12px var(--sans); white-space: nowrap; box-shadow: 0 2px 8px rgba(0,0,0,.25); display: inline-flex; align-items: center; gap: 5px; color: #1d2428; }
 .mk-base i { display: grid; place-items: center; width: 20px; height: 20px; border-radius: 50%; color: #fff; font-style: normal; font-size: 11px; }
 .mk-air { font-size: 18px; filter: drop-shadow(0 1px 2px rgba(0,0,0,.4)); }
-.mk-us { width: 30px; height: 30px; border-radius: 50%; background: var(--accent); border: 3px solid #fff; animation: pulse 1.8s infinite; display: grid; place-items: center; font-size: 14px; }
+.mk-us { position: relative; width: 30px; height: 30px; border-radius: 50%; background: var(--accent); border: 3px solid #fff; animation: pulse 1.8s infinite; display: grid; place-items: center; font-size: 14px; }
+.mk-us::after { content: ""; position: absolute; left: 50%; bottom: -12px; transform: translateX(-50%); border: 6px solid transparent; border-top: 8px solid var(--accent); }
 @keyframes pulse { 0% { box-shadow: 0 0 0 0 rgba(229,72,77,.55); } 70% { box-shadow: 0 0 0 16px rgba(229,72,77,0); } 100% { box-shadow: 0 0 0 0 rgba(229,72,77,0); } }
 .leaflet-container { font-family: var(--sans); }
 .leaflet-div-icon { background: none; border: 0; }
+.dark-tiles { filter: invert(1) hue-rotate(180deg) brightness(.9) contrast(.9) saturate(.6); }
 .route-today { stroke-dasharray: 10 8; animation: dash 1s linear infinite; }
 @keyframes dash { to { stroke-dashoffset: -18; } }
 .pop img { width: 220px; height: 130px; object-fit: cover; border-radius: 8px; margin-bottom: 6px; }

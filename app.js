@@ -220,12 +220,16 @@ function initMap() {
   if (!window.L) { $('#map').innerHTML = '<p class="note" style="padding:20px">The map could not load.</p>'; return; }
   const dark = matchMedia('(prefers-color-scheme: dark)').matches;
   map = L.map('map', { scrollWheelZoom: false, zoomSnap: 0.25 }).setView([23.7, 121], 7);
-  L.tileLayer(`https://{s}.basemaps.cartocdn.com/rastertiles/${dark ? 'dark_all' : 'voyager'}/{z}/{x}/{y}{r}.png`, {
-    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> &copy; <a href="https://carto.com/attributions">CARTO</a>', maxZoom: 18, subdomains: 'abcd',
+  const street = L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors', maxZoom: 19, className: dark ? 'dark-tiles' : '',
   }).addTo(map);
+  const sat = L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}', {
+    attribution: 'Imagery &copy; Esri, Maxar, Earthstar Geographics', maxZoom: 18,
+  });
+  L.control.layers({ 'Map': street, 'Satellite': sat }, null, { position: 'topright' }).addTo(map);
   map.on('click', () => map.scrollWheelZoom.enable());
   map.on('mouseout', () => map.scrollWheelZoom.disable());
-  $('#map-legend').innerHTML = '<span class="lg-car">drive</span><span class="lg-rail">train</span><span class="lg-flight">flight</span><span class="lg-none">🧳 = where we are · lines approximate · click map, then scroll to zoom</span>';
+  $('#map-legend').innerHTML = '<span class="lg-car">drive</span><span class="lg-rail">train</span><span class="lg-flight">flight</span><span class="lg-none">🧳 = where we are · lines approximate · click map, then scroll to zoom · Satellite view top right</span>';
   drawMapLayers();
 }
 
@@ -255,7 +259,7 @@ function drawMapLayers() {
       <div class="links">${placeLinks(p)}</div></div>`, { maxWidth: 240 });
     m.addTo(mapLayers);
   });
-  usMarker = L.marker([25.04, 121.56], { icon: L.divIcon({ className: '', html: '<div class="mk-us">🧳</div>', iconSize: [30, 30], iconAnchor: [15, 15] }), zIndexOffset: 1000, interactive: false }).addTo(mapLayers);
+  usMarker = L.marker([25.04, 121.56], { icon: L.divIcon({ className: '', html: '<div class="mk-us">🧳</div>', iconSize: [30, 30], iconAnchor: [15, 42] }), zIndexOffset: 1000, interactive: false }).addTo(mapLayers);
 }
 
 function updateMap(animate) {
