@@ -2,7 +2,7 @@
   "meta": {
     "title": "Taiwan family trip, summer 2027",
     "prepared": "2026-11-27",
-    "status": "Draft plan. Nothing is booked. Flight prices are Google Flights estimates from a Nov 27, 2026 search and will change.",
+    "status": "Draft plan. Nothing is booked. Flight and lodging prices are estimates from Nov 27, 2026 searches (Google Flights, Booking.com, Airbnb) and will change.",
     "currency": "USD",
     "note_for_builder": "Every item carries a status. Show estimates and unconfirmed items differently from confirmed ones. Do not present estimates as quotes.",
     "updated": "2026-11-27",
@@ -12,8 +12,13 @@
     "count": 5,
     "adults": 2,
     "children": 3,
-    "notes": "Youngest child is 6. Searches so far priced all 5 as adults; child fares may differ slightly.",
-    "home_airport": "BOS"
+    "notes": "Kids are 6, 12 and 15. Flights were priced with all 5 as adults; airline child fares usually stop at age 11, so only the 6-year-old might pay a little less. Hotels often count the 12- and 15-year-olds as adults: book adjoining rooms or confirm bed setup for 5.",
+    "home_airport": "BOS",
+    "children_ages": [
+      6,
+      12,
+      15
+    ]
   },
   "constraints": [
     "Kids finish school that week, so departure no earlier than Friday night Jun 25, 2027",
@@ -23,7 +28,9 @@
     "At least 3 full days in Taipei at the start for mother-in-law's 80th birthday",
     "Not staying with family; need hotels throughout",
     "Home Saturday Jul 10 so Sunday is free to recover before work and camp",
-    "Leisurely pace: fewer, longer home bases; less touring"
+    "Leisurely pace: fewer, longer home bases; less touring",
+    "Lodging: one room with a cot or foldout when possible; connecting rooms next; two separate rooms last. AC is a must; pools are a bonus, not required",
+    "Budget for lodging: up to about $450 a night for hotels; around $300 a night preferred"
   ],
   "summary": {
     "depart": "2027-06-25",
@@ -48,7 +55,11 @@
       }
     ],
     "flight_budget_usd": 10000,
-    "flight_paid_usd": null
+    "flight_paid_usd": null,
+    "lodging_budget_per_night_usd": {
+      "preferred": 300,
+      "max": 450
+    }
   },
   "flights": [
     {
@@ -199,16 +210,21 @@
       "place": "Taipei",
       "overnight": "Taipei",
       "plan": [
-        "Art museums",
-        "Gardens (Lin Family Mansion and Garden)",
-        "Tea houses at Maokong or Pinglin"
+        "Morning: Yangmingshan National Park — Qingtiangang grassland (water buffalo) and Xiaoyoukeng volcanic fumaroles; under an hour's drive from central Taipei",
+        "Afternoon: an art museum"
       ],
       "places": [
-        "tfam",
-        "linfamily",
-        "maokong"
+        "qingtiangang",
+        "xiaoyoukeng",
+        "tfam"
       ],
-      "travel": []
+      "travel": [
+        {
+          "mode": "car",
+          "hours": 2,
+          "label": "Yangmingshan and back (under an hour each way)"
+        }
+      ]
     },
     {
       "date": "2027-07-01",
@@ -310,25 +326,25 @@
       "date": "2027-07-06",
       "dow": "Tue",
       "region": "east",
-      "place": "Dulan",
-      "overnight": "Dulan",
+      "place": "Chenggong",
+      "overnight": "Chenggong",
       "plan": [
-        "Kenting to Dulan, about 2h15 driving via the South Link Highway",
-        "Jinlun Bridge viewpoint",
-        "Lunch at Taitung Railway Art Village (about 20 min from Dulan)",
-        "Evening around Dulan Sugar Factory and Dulan Beach"
+        "Kenting to Chenggong, about 3 hours driving (South Link Highway, then coast Highway 11); approximate",
+        "Stops on the way: Jinlun Bridge viewpoint, Taitung Railway Art Village, Dulan Sugar Factory",
+        "Evening at Chenggong fishing harbor"
       ],
       "places": [
         "jinlun",
         "southlink",
         "railart",
-        "dulansugar"
+        "dulansugar",
+        "chenggong"
       ],
       "travel": [
         {
           "mode": "car",
-          "hours": 2.25,
-          "label": "South Link Highway to Dulan"
+          "hours": 3,
+          "label": "Kenting → Chenggong, plus stops (approximate)"
         }
       ]
     },
@@ -336,22 +352,28 @@
       "date": "2027-07-07",
       "dow": "Wed",
       "region": "east",
-      "place": "Dulan (valley day trip)",
-      "overnight": "Dulan",
+      "place": "Chenggong (valley day trip)",
+      "overnight": "Chenggong",
       "plan": [
-        "Day loop inland: Luye tea plateau",
-        "Chishang Brown Boulevard rice fields (about 1h15 each way from Dulan)",
-        "Back to Dulan for dinner"
+        "Day loop inland: Luye tea plateau and Chishang Brown Boulevard rice fields (roughly 1h15 each way; approximate)",
+        "Optional add-on: Wulu Gorge on the Southern Cross-Island Highway, about 20 km up from Guanshan",
+        "Back to Chenggong for dinner"
       ],
       "places": [
         "luye",
-        "chishang"
+        "chishang",
+        "wulu"
       ],
       "travel": [
         {
           "mode": "car",
           "hours": 2.5,
-          "label": "Valley loop, about 1h15 each way"
+          "label": "Valley loop, about 1h15 each way (approximate)"
+        },
+        {
+          "mode": "car",
+          "label": "Wulu Gorge add-on",
+          "optional": true
         }
       ]
     },
@@ -359,22 +381,27 @@
       "date": "2027-07-08",
       "dow": "Thu",
       "region": "east",
-      "place": "Dulan",
-      "overnight": "Dulan",
+      "place": "Chenggong",
+      "overnight": "Chenggong",
       "plan": [
-        "Free day: beach, cafes, art spaces",
-        "Optional drive up the coast to the Sanxiantai footbridge (about 1 hour each way)"
+        "Morning: Sanxiantai footbridge, a short drive from Chenggong",
+        "Afternoon: Dulan cafes, art spaces and beach (about 30 min south)",
+        "Easy evening"
       ],
       "places": [
+        "sanxiantai",
         "dulan",
-        "sanxiantai"
+        "chenggong"
       ],
       "travel": [
         {
           "mode": "car",
-          "hours": 2,
-          "label": "Sanxiantai and back",
-          "optional": true
+          "label": "Sanxiantai, a short drive"
+        },
+        {
+          "mode": "car",
+          "hours": 1,
+          "label": "Dulan and back, about 30 min each way"
         }
       ]
     },
@@ -385,7 +412,7 @@
       "place": "Taipei",
       "overnight": "Taipei",
       "plan": [
-        "Drop car in Taitung",
+        "Drive to Taitung (about 1 hour; approximate) and drop the car",
         "Train to Taipei (fastest about 3.5 hours) or short flight Taitung to Songshan",
         "Last dinner with family"
       ],
@@ -393,6 +420,11 @@
         "taipei"
       ],
       "travel": [
+        {
+          "mode": "car",
+          "hours": 1,
+          "label": "Drive to Taitung, drop the car (approximate)"
+        },
         {
           "mode": "rail",
           "hours": 3.5,
@@ -442,7 +474,45 @@
       "check_out": "2027-07-01",
       "nights": 4,
       "status": "to book",
-      "notes": "Two rooms or a family suite. Ask for early check-in (land 9:50 AM)",
+      "notes": "Preferred: Shangri-La family room + extra bed. Ask for early check-in (land 9:50 AM).",
+      "lodging_options": [
+        {
+          "name": "Shangri-La Far Eastern, Taipei",
+          "url": "https://www.booking.com/hotel/tw/shangri-la-s-far-eastern-plaza-taipei.html?checkin=2027-06-27&checkout=2027-07-01&group_adults=2&group_children=3&age=6&age=12&age=15&no_rooms=1&selected_currency=USD",
+          "platform": "Booking.com",
+          "price_total_usd": 1432,
+          "price_nights": 4,
+          "rating": "8.9",
+          "beds": "Grand Deluxe Family Room (sleeps 4) + extra bed",
+          "pool": true,
+          "status": "favorite",
+          "notes": "About $423/night including extra bed (TWD 2,079/night, paid at hotel). Rooftop pool, Taipei 101 views. Confirm the family room can take a 5th bed."
+        },
+        {
+          "name": "Sotetsu Grand Fresa Taipei Ximen",
+          "url": "https://www.booking.com/hotel/tw/xiang-tie-fan-dian-tai-bei-xi-men-zhong-zheng-qu.html?checkin=2027-06-27&checkout=2027-07-01&group_adults=2&group_children=3&age=6&age=12&age=15&no_rooms=1&selected_currency=USD",
+          "platform": "Booking.com",
+          "price_total_usd": 1274,
+          "price_nights": 4,
+          "rating": "9.2",
+          "beds": "Adjoining rooms, 4 twin beds",
+          "pool": false,
+          "status": "option",
+          "notes": "Near the airport train; no pool"
+        },
+        {
+          "name": "Hotel Metropolitan Premier Taipei",
+          "url": "https://www.booking.com/hotel/tw/jr-dong-ri-ben-da-fan-dian-tai-bei.html?checkin=2027-06-27&checkout=2027-07-01&group_adults=2&group_children=3&age=6&age=12&age=15&no_rooms=1&selected_currency=USD",
+          "platform": "Booking.com",
+          "price_total_usd": 1389,
+          "price_nights": 4,
+          "rating": "9.0",
+          "beds": "Connecting rooms, 4 twin beds",
+          "pool": true,
+          "status": "option",
+          "notes": "Pool"
+        }
+      ],
       "place_id": "taipei"
     },
     {
@@ -451,7 +521,57 @@
       "check_out": "2027-07-03",
       "nights": 2,
       "status": "to book",
-      "notes": "A pool helps on hot afternoons",
+      "notes": "Undecided. Look for one room plus an extra bed first.",
+      "lodging_options": [
+        {
+          "name": "City Suites - Kaohsiung Chenai",
+          "url": "https://www.booking.com/hotel/tw/citysuites-kaohsiungchenai.html?checkin=2027-07-01&checkout=2027-07-03&group_adults=2&group_children=3&age=6&age=12&age=15&no_rooms=1&selected_currency=USD",
+          "platform": "Booking.com",
+          "price_total_usd": 300,
+          "price_nights": 2,
+          "rating": "8.5",
+          "beds": "One room, 3 double beds",
+          "pool": false,
+          "status": "option",
+          "notes": "Fits the one-room preference; breakfast included; no pool"
+        },
+        {
+          "name": "TAI Urban Resort",
+          "url": "https://www.booking.com/hotel/tw/cheng-yi-jiu-dian.html?checkin=2027-07-01&checkout=2027-07-03&group_adults=2&group_children=3&age=6&age=12&age=15&no_rooms=1&selected_currency=USD",
+          "platform": "Booking.com",
+          "price_total_usd": 485,
+          "price_nights": 2,
+          "rating": "9.2",
+          "beds": "Japanese-style quad, 2 full beds",
+          "pool": true,
+          "status": "option",
+          "notes": "Pool. Confirm an extra bed can be added"
+        },
+        {
+          "name": "Hotel Nikko Kaohsiung",
+          "url": "https://www.booking.com/hotel/tw/nikko-kaohsiung.html?checkin=2027-07-01&checkout=2027-07-03&group_adults=2&group_children=3&age=6&age=12&age=15&no_rooms=1&selected_currency=USD",
+          "platform": "Booking.com",
+          "price_total_usd": 766,
+          "price_nights": 2,
+          "rating": "9.3",
+          "beds": "Two rooms",
+          "pool": true,
+          "status": "fallback",
+          "notes": "Pool; needs two rooms"
+        },
+        {
+          "name": "Kaohsiung Marriott Hotel",
+          "url": "https://www.booking.com/hotel/tw/kaohsiung-marriott.html?checkin=2027-07-01&checkout=2027-07-03&group_adults=2&group_children=3&age=6&age=12&age=15&no_rooms=1&selected_currency=USD",
+          "platform": "Booking.com",
+          "price_total_usd": 771,
+          "price_nights": 2,
+          "rating": "9.1",
+          "beds": "Two rooms (no extra beds offered)",
+          "pool": true,
+          "status": "fallback",
+          "notes": "Pool; needs two rooms"
+        }
+      ],
       "place_id": "kaohsiung"
     },
     {
@@ -460,17 +580,81 @@
       "check_out": "2027-07-06",
       "nights": 3,
       "status": "to book",
-      "notes": "Near Houbihu makes the night tide-pool walk easy",
+      "notes": "Undecided. Ask any Airbnb host for their minsu (homestay) license number before booking.",
+      "lodging_options": [
+        {
+          "name": "Hengchun townhouse with balcony pool",
+          "url": "https://www.airbnb.com/rooms/1093420964152115580?check_in=2027-07-03&check_out=2027-07-06&adults=3&children=2&currency=USD",
+          "platform": "Airbnb",
+          "price_total_usd": 588,
+          "price_nights": 3,
+          "rating": "4.88 (8 reviews)",
+          "beds": "2 bedrooms: queen + 2 singles; 2 queens",
+          "pool": true,
+          "status": "option",
+          "notes": "Private balcony pool, AC; Hengchun old town, about 10 min drive to the beach"
+        },
+        {
+          "name": "Small Day ocean-view villa",
+          "url": "https://www.airbnb.com/rooms/8113104?check_in=2027-07-03&check_out=2027-07-06&adults=3&children=2&currency=USD",
+          "platform": "Airbnb",
+          "price_total_usd": 437,
+          "price_nights": 3,
+          "rating": "4.86 (77 reviews)",
+          "beds": "2 bedrooms, 3 queens",
+          "pool": false,
+          "status": "option",
+          "notes": "Beachfront, sea views, near Shell Beach and Eluanbi lighthouse; no pool"
+        },
+        {
+          "name": "DaiDaivilla",
+          "url": "https://www.airbnb.com/rooms/888774443752447535?check_in=2027-07-03&check_out=2027-07-06&adults=3&children=2&currency=USD",
+          "platform": "Airbnb",
+          "price_total_usd": 778,
+          "price_nights": 3,
+          "rating": "5.0 (3 reviews)",
+          "beds": "2 bedrooms, 4 beds",
+          "pool": true,
+          "status": "option",
+          "notes": "Private pool and courtyard"
+        },
+        {
+          "name": "Hillside bungalow",
+          "url": "https://www.airbnb.com/rooms/1295417727494020775?check_in=2027-07-03&check_out=2027-07-06&adults=3&children=2&currency=USD",
+          "platform": "Airbnb",
+          "price_total_usd": 861,
+          "price_nights": 3,
+          "rating": "4.92 (38 reviews)",
+          "beds": "3 bedrooms, 4 queens",
+          "pool": false,
+          "status": "option",
+          "notes": "Beach access"
+        }
+      ],
       "place_id": "kenting"
     },
     {
-      "place": "Dulan",
+      "place": "Chenggong",
       "check_in": "2027-07-06",
       "check_out": "2027-07-09",
       "nights": 3,
       "status": "to book",
-      "notes": "Base for the east coast and the inland valley. Mostly guesthouses; confirm space for 5.",
-      "place_id": "dulan"
+      "notes": "Base for the east coast and the inland valley, about 30 min north of Dulan.",
+      "lodging_options": [
+        {
+          "name": "Hi Loma' (restored old house)",
+          "url": "https://www.airbnb.com/rooms/868431713694947410?check_in=2027-07-06&check_out=2027-07-09&adults=3&children=2&currency=USD",
+          "platform": "Airbnb",
+          "price_total_usd": 781,
+          "price_nights": 3,
+          "rating": "4.93 (40 reviews), Superhost",
+          "beds": "4 bedrooms, 6 beds (2 kings, 4 queens), 3 baths",
+          "pool": false,
+          "status": "favorite",
+          "notes": "Renovated old house on Sanmin Road in Chenggong town; kitchen, free washer. Host lives elsewhere and uses self check-in: ask for the minsu license number before booking."
+        }
+      ],
+      "place_id": "chenggong"
     },
     {
       "place": "Taipei",
@@ -478,7 +662,7 @@
       "check_out": "2027-07-10",
       "nights": 1,
       "status": "to book",
-      "notes": "Easy airport-train ride to TPE",
+      "notes": "Plan: same hotel as the first Taipei stay. Not yet priced.",
       "place_id": "taipei"
     }
   ],
@@ -518,10 +702,11 @@
       "notes": "$8,986 booking direct with Cathay; $8,555 lowest third-party (Nov 27, 2026, 5 adults). Child fares may differ."
     },
     {
-      "item": "Taiwan hotels, 13 nights",
-      "low": null,
-      "high": null,
-      "status": "unknown"
+      "item": "Lodging, 12 of 13 nights (Jul 9 Taipei not priced)",
+      "low": 2792,
+      "high": 3888,
+      "status": "estimate",
+      "notes": "Low: Sotetsu + City Suites + Small Day villa + Hi Loma'. High: Shangri-La with extra bed + Howard Plaza-level Kaohsiung + hillside bungalow + Hi Loma'. Nov 27, 2026 searches."
     },
     {
       "item": "Rental car, 6 days one-way",
@@ -556,7 +741,7 @@
       "rain": "Wet season; likely similar to Kaohsiung (not verified)"
     },
     {
-      "place": "Taitung (near Dulan)",
+      "place": "Taitung (near Chenggong)",
       "high_f": 89,
       "low_f": 79,
       "rain": "About 13 in, about 16 rainy days"
@@ -574,13 +759,28 @@
       "status": "open"
     },
     {
-      "task": "Book Taipei hotel, 4 + 1 nights; ask for early check-in Jun 27",
+      "task": "Email Shangri-La to confirm the Grand Deluxe Family Room takes an extra bed for 5",
+      "when": "Before booking",
+      "status": "open"
+    },
+    {
+      "task": "Pick Kaohsiung hotel (one room + extra bed preferred)",
       "when": "Winter",
       "status": "open"
     },
     {
-      "task": "Book Kaohsiung (2), Kenting (3) and Dulan (3) stays",
+      "task": "Pick Kenting Airbnb; ask host for minsu license number",
       "when": "Winter/spring",
+      "status": "open"
+    },
+    {
+      "task": "Ask Hi Loma' (Chenggong) host for minsu license number, then book",
+      "when": "Winter/spring",
+      "status": "open"
+    },
+    {
+      "task": "Book Taipei hotel, 4 + 1 nights (Shangri-La preferred); ask for early check-in Jun 27",
+      "when": "Winter",
       "status": "open"
     },
     {
@@ -689,6 +889,22 @@
     {
       "title": "Where to stay in Istanbul with family",
       "url": "https://istanbul.com/blog/family-fun/where-to-stay-in-istanbul-for-families"
+    },
+    {
+      "title": "Yangmingshan National Park guide (Taiwan Obsessed)",
+      "url": "https://www.taiwanobsessed.com/yangmingshan-national-park/"
+    },
+    {
+      "title": "Taipei Times: Wulu Gorge on the Southern Cross-Island Highway",
+      "url": "https://www.taipeitimes.com/News/feat/archives/2020/11/27/2003747670"
+    },
+    {
+      "title": "Taipei Dept. of Information and Tourism: choose licensed accommodation (Jul 2026)",
+      "url": "https://www.travel.taipei/en/news/details/67587"
+    },
+    {
+      "title": "Booking.com and Airbnb searches for Jun 27-Jul 9, 2027 (Nov 27, 2026)",
+      "url": null
     }
   ],
   "journeys": [
@@ -711,6 +927,54 @@
       "detail": "11.5-hour Istanbul layover out, 2 nights in Istanbul back; evening departure; $8,220 for 5 (Ecofly). Dropped for a shorter route and 2 more nights in Taiwan."
     }
   ],
+  "nature_highlights": [
+    {
+      "name": "Yangmingshan National Park",
+      "near": "Taipei",
+      "day": "2027-06-30",
+      "detail": "Qingtiangang grassland with water buffalo, Xiaoyoukeng fumaroles; under an hour's drive",
+      "status": "planned",
+      "place_id": "qingtiangang"
+    },
+    {
+      "name": "Kenting National Park coast",
+      "near": "Kenting",
+      "day": "2027-07-03 to 2027-07-05",
+      "detail": "Houbihu tide pools; sunset cliffs near Eluanbi",
+      "status": "planned",
+      "place_id": "houbihu"
+    },
+    {
+      "name": "Wulu Gorge (Southern Cross-Island Highway)",
+      "near": "Chishang/Guanshan",
+      "day": "2027-07-07",
+      "detail": "Gorge scenery about 20 km up from Guanshan; mountain road, check for typhoon closures",
+      "status": "optional",
+      "place_id": "wulu"
+    },
+    {
+      "name": "Walami Trail (Yushan National Park)",
+      "near": "Yuli",
+      "day": null,
+      "detail": "Often closed after typhoons; check status the week before",
+      "status": "idea",
+      "place_id": "walami"
+    }
+  ],
+  "airports": {
+    "BOS": {
+      "name": "Boston Logan",
+      "tz": -4
+    },
+    "HKG": {
+      "name": "Hong Kong",
+      "tz": 8
+    },
+    "TPE": {
+      "name": "Taipei Taoyuan",
+      "tz": 8
+    }
+  },
   "places": [
     {
       "id": "taipei",
@@ -738,6 +1002,34 @@
       "wiki": "https://en.wikipedia.org/wiki/National_Palace_Museum"
     },
     {
+      "id": "qingtiangang",
+      "name": "Qingtiangang grassland",
+      "region": "taipei",
+      "kind": "sight",
+      "lat": 25.168,
+      "lon": 121.574,
+      "coords_approx": true,
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Water_buffalo_on_Qingtiangang_Grassland_2021-01-04.jpg/960px-Water_buffalo_on_Qingtiangang_Grassland_2021-01-04.jpg",
+      "photo_page": "https://commons.wikimedia.org/wiki/File:Water_buffalo_on_Qingtiangang_Grassland_2021-01-04.jpg",
+      "photo_caption": "Water buffalo on the grassland, Yangmingshan",
+      "video_query": "Qingtiangang grassland Yangmingshan water buffalo",
+      "wiki": "https://en.wikipedia.org/wiki/Yangmingshan"
+    },
+    {
+      "id": "xiaoyoukeng",
+      "name": "Xiaoyoukeng fumaroles",
+      "region": "taipei",
+      "kind": "sight",
+      "lat": 25.1764,
+      "lon": 121.5463,
+      "coords_approx": true,
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Xiao_You_Keng_Fumarole.jpg/960px-Xiao_You_Keng_Fumarole.jpg",
+      "photo_page": "https://commons.wikimedia.org/wiki/File:Xiao_You_Keng_Fumarole.jpg",
+      "photo_caption": "Volcanic steam vents, Yangmingshan",
+      "video_query": "Xiaoyoukeng Yangmingshan fumaroles",
+      "wiki": "https://en.wikipedia.org/wiki/Yangmingshan"
+    },
+    {
       "id": "tfam",
       "name": "Taipei Fine Arts Museum",
       "region": "taipei",
@@ -747,32 +1039,8 @@
       "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Taipei_Fine_Arts_Museum_20150919.jpg/960px-Taipei_Fine_Arts_Museum_20150919.jpg",
       "photo_page": "https://commons.wikimedia.org/wiki/File:Taipei_Fine_Arts_Museum_20150919.jpg",
       "video_query": "Taipei Fine Arts Museum",
-      "wiki": "https://en.wikipedia.org/wiki/Taipei_Fine_Arts_Museum"
-    },
-    {
-      "id": "linfamily",
-      "name": "Lin Family Mansion and Garden",
-      "region": "taipei",
-      "kind": "sight",
-      "lat": 25.0103,
-      "lon": 121.4556,
-      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Lin_Family_Mansion_and_Garden_2006-6-28_11-16-18_0048.jpg/500px-Lin_Family_Mansion_and_Garden_2006-6-28_11-16-18_0048.jpg",
-      "photo_page": "https://commons.wikimedia.org/wiki/File:Lin_Family_Mansion_and_Garden_2006-6-28_11-16-18_0048.jpg",
-      "video_query": "Lin Family Mansion and Garden Banqiao",
-      "wiki": "https://en.wikipedia.org/wiki/Lin_Family_Mansion_and_Garden"
-    },
-    {
-      "id": "maokong",
-      "name": "Maokong tea houses",
-      "region": "taipei",
-      "kind": "sight",
-      "lat": 24.968,
-      "lon": 121.588,
-      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Taipei_101_from_teahouse_in_Maokong.jpg/960px-Taipei_101_from_teahouse_in_Maokong.jpg",
-      "photo_page": "https://commons.wikimedia.org/wiki/File:Taipei_101_from_teahouse_in_Maokong.jpg",
-      "video_query": "Maokong gondola tea house",
-      "wiki": "https://en.wikipedia.org/wiki/Maokong",
-      "photo_caption": "Taipei 101 seen from a Maokong tea house"
+      "wiki": "https://en.wikipedia.org/wiki/Taipei_Fine_Arts_Museum",
+      "photo_caption": "One option for the afternoon art museum"
     },
     {
       "id": "hsr",
@@ -913,10 +1181,25 @@
       "wiki": "https://en.wikipedia.org/wiki/Taitung_Railway_Art_Village"
     },
     {
+      "id": "chenggong",
+      "name": "Chenggong",
+      "region": "east",
+      "kind": "base",
+      "lat": 23.097,
+      "lon": 121.379,
+      "coords_approx": true,
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/2023_Chenggong_Fishing_Harbor_A.jpg/960px-2023_Chenggong_Fishing_Harbor_A.jpg",
+      "photo_page": "https://commons.wikimedia.org/wiki/File:2023_Chenggong_Fishing_Harbor_A.jpg",
+      "photo_caption": "Chenggong fishing harbor",
+      "video_query": "Chenggong Taitung fishing harbor",
+      "wiki": "https://en.wikipedia.org/wiki/Chenggong,_Taitung",
+      "weather": "Taitung (near Chenggong)"
+    },
+    {
       "id": "dulan",
       "name": "Dulan",
       "region": "east",
-      "kind": "base",
+      "kind": "sight",
       "lat": 22.876,
       "lon": 121.233,
       "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Seascape_looking_towards_Jinzun_on_a_sunny_day_in_August.jpg/960px-Seascape_looking_towards_Jinzun_on_a_sunny_day_in_August.jpg",
@@ -924,7 +1207,6 @@
       "video_query": "Dulan Taitung",
       "wiki": "https://en.wikipedia.org/wiki/Donghe,_Taitung",
       "photo_caption": "The coast just north of Dulan",
-      "weather": "Taitung (near Dulan)",
       "coords_approx": true
     },
     {
@@ -967,6 +1249,32 @@
       "coords_approx": true
     },
     {
+      "id": "wulu",
+      "name": "Wulu Gorge",
+      "region": "east",
+      "kind": "sight",
+      "lat": 23.165,
+      "lon": 121.045,
+      "coords_approx": true,
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Pinus_fragilissima%2C_in_Wulu_Gorge%2C_Taitung%2C_Taiwan_01.jpg/960px-Pinus_fragilissima%2C_in_Wulu_Gorge%2C_Taitung%2C_Taiwan_01.jpg",
+      "photo_page": "https://commons.wikimedia.org/wiki/File:Pinus_fragilissima,_in_Wulu_Gorge,_Taitung,_Taiwan_01.jpg",
+      "photo_caption": "Optional add-on from Guanshan",
+      "video_query": "Wulu Gorge Southern Cross-Island Highway"
+    },
+    {
+      "id": "walami",
+      "name": "Walami Trail",
+      "region": "east",
+      "kind": "sight",
+      "lat": 23.33,
+      "lon": 121.235,
+      "coords_approx": true,
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Walami_Trail_%E7%93%A6%E6%8B%89%E7%B1%B3%E6%AD%A5%E9%81%93_-_panoramio_%281%29.jpg/960px-Walami_Trail_%E7%93%A6%E6%8B%89%E7%B1%B3%E6%AD%A5%E9%81%93_-_panoramio_%281%29.jpg",
+      "photo_page": "https://commons.wikimedia.org/wiki/File:Walami_Trail_%E7%93%A6%E6%8B%89%E7%B1%B3%E6%AD%A5%E9%81%93_-_panoramio_(1).jpg",
+      "photo_caption": "Idea only, not on a day yet",
+      "video_query": "Walami Trail Yushan National Park"
+    },
+    {
       "id": "sanxiantai",
       "name": "Sanxiantai footbridge",
       "region": "east",
@@ -1003,20 +1311,6 @@
       "wiki": "https://en.wikipedia.org/wiki/Hong_Kong_International_Airport"
     }
   ],
-  "airports": {
-    "BOS": {
-      "name": "Boston Logan",
-      "tz": -4
-    },
-    "HKG": {
-      "name": "Hong Kong",
-      "tz": 8
-    },
-    "TPE": {
-      "name": "Taipei Taoyuan",
-      "tz": 8
-    }
-  },
   "routes": [
     {
       "date": "2027-06-27",
@@ -1045,6 +1339,29 @@
         [
           25.0375,
           121.5625
+        ]
+      ]
+    },
+    {
+      "date": "2027-06-30",
+      "mode": "car",
+      "label": "Yangmingshan",
+      "path": [
+        [
+          25.0375,
+          121.5625
+        ],
+        [
+          25.1,
+          121.55
+        ],
+        [
+          25.1764,
+          121.5463
+        ],
+        [
+          25.168,
+          121.574
         ]
       ]
     },
@@ -1105,7 +1422,7 @@
     {
       "date": "2027-07-06",
       "mode": "car",
-      "label": "South Link Highway",
+      "label": "South Link Highway and coast road to Chenggong",
       "path": [
         [
           21.946,
@@ -1146,6 +1463,14 @@
         [
           22.876,
           121.233
+        ],
+        [
+          22.97,
+          121.3
+        ],
+        [
+          23.097,
+          121.379
         ]
       ]
     },
@@ -1155,12 +1480,16 @@
       "label": "Valley loop",
       "path": [
         [
-          22.876,
-          121.233
+          23.097,
+          121.379
         ],
         [
-          22.8,
-          121.17
+          22.97,
+          121.3
+        ],
+        [
+          23.0,
+          121.22
         ],
         [
           22.913,
@@ -1177,18 +1506,33 @@
       ]
     },
     {
-      "date": "2027-07-08",
+      "date": "2027-07-07",
       "mode": "car",
-      "label": "Sanxiantai (optional)",
+      "label": "Wulu Gorge (optional)",
       "optional": true,
       "path": [
         [
-          22.876,
-          121.233
+          23.05,
+          121.16
         ],
         [
-          23.0,
-          121.32
+          23.1,
+          121.17
+        ],
+        [
+          23.165,
+          121.045
+        ]
+      ]
+    },
+    {
+      "date": "2027-07-08",
+      "mode": "car",
+      "label": "Sanxiantai",
+      "path": [
+        [
+          23.097,
+          121.379
         ],
         [
           23.1248,
@@ -1197,14 +1541,52 @@
       ]
     },
     {
-      "date": "2027-07-09",
-      "mode": "rail",
-      "label": "Train to Taipei",
+      "date": "2027-07-08",
+      "mode": "car",
+      "label": "Dulan and back",
       "path": [
+        [
+          23.097,
+          121.379
+        ],
+        [
+          22.97,
+          121.3
+        ],
+        [
+          22.876,
+          121.233
+        ]
+      ]
+    },
+    {
+      "date": "2027-07-09",
+      "mode": "car",
+      "label": "Drive to Taitung",
+      "path": [
+        [
+          23.097,
+          121.379
+        ],
+        [
+          22.97,
+          121.3
+        ],
         [
           22.876,
           121.233
         ],
+        [
+          22.793,
+          121.123
+        ]
+      ]
+    },
+    {
+      "date": "2027-07-09",
+      "mode": "rail",
+      "label": "Train to Taipei",
+      "path": [
         [
           22.793,
           121.123

@@ -29,6 +29,10 @@ Open `data/trip.json` on GitHub, click the pencil icon, edit, and commit. Keep i
 - `places` in `data/trip.json` lists every spot with a photo (Wikimedia Commons, each linked to its credit page), map coordinates, and a `video_query` used for the ▶ Videos button (a YouTube search). Add `"video_url"` to a place to point the button at one specific video instead.
 - Each day's `places` decides which photos and pins show for that day; `travel` drives the hours-on-the-move bars; `routes` draws the (approximate) lines on the map.
 
+## Where to stay
+
+Each stay's `lodging_options` show as cards in **Where to stay**, sorted booked → favorite → option → fallback. In edit mode, each card has a status menu (favorite / option / fallback / booked / ruled out). The price chart compares listed price ÷ nights against `summary.lodging_budget_per_night_usd` ($300 preferred, $450 max).
+
 ## Data rules
 
 - Nothing is booked until its `status` is `"booked"`. Flight prices are Google Flights estimates from Nov 27, 2026, not quotes.

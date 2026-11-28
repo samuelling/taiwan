@@ -10,6 +10,7 @@ const MONTHS = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov
 const DOWS = ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
 const BOOKING_STATUSES = ['estimate', 'to book', 'booked'];
 const BUDGET_STATUSES = ['unknown', 'estimate', 'booked'];
+const OPTION_STATUSES = ['favorite', 'option', 'fallback', 'booked', 'ruled out'];
 const REGION_LABEL = { taipei: 'Taipei', south: 'South', east: 'East coast', transit: 'Travel' };
 const MODE_ICON = { flight: '✈️', layover: '⏳', rail: '🚄', car: '🚗' };
 const ICONS = [
@@ -22,7 +23,7 @@ const ICONS = [
 
 let baseText = '', base = null, data = null;
 let editing = false, draftStale = false;
-let dayIdx = 0, playTimer = null, photoIdx = 0, placeFilter = 'all';
+let dayIdx = 0, playTimer = null, photoIdx = 0, placeFilter = 'all', stayIdx = 0;
 let map = null, mapLayers = null, usMarker = null, usAnim = null;
 const routeLines = new Map();
 
@@ -49,6 +50,7 @@ function toUTC(isoDT, code) {
 }
 function inTZ(ms, code) { const d = new Date(ms + (data.airports?.[code]?.tz ?? 0) * 3600e3); return { h: d.getUTCHours(), m: d.getUTCMinutes() }; }
 
+const pickOf = (st) => (st?.lodging_options || []).find((o) => o.status === 'booked') || (st?.lodging_options || []).find((o) => o.status === 'favorite');
 const placeById = (id) => (data.places || []).find((p) => p.id === id);
 const stayOn = (iso) => data.stays.find((s) => s.check_in <= iso && iso < s.check_out);
 const weatherFor = (pl) => pl && data.weather_july_averages.find((w) => w.place === pl.weather);
@@ -132,7 +134,7 @@ function renderHero() {
   $('#hero-stats').innerHTML = [
     `<div class="stat"><b>${fmtDate(s.depart, false)} – ${fmtDate(s.return, false)}</b>${s.total_days} days</div>`,
     `<div class="stat"><b>${s.nights.taiwan} nights</b>in Taiwan, ${s.hotel_bases} bases</div>`,
-    `<div class="stat"><b>${data.travelers.count} of us</b>${data.travelers.adults} adults, ${data.travelers.children} kids</div>`,
+    `<div class="stat"><b>${data.travelers.count} of us</b>${data.travelers.adults} adults + kids ${(data.travelers.children_ages || []).join(', ') || data.travelers.children}</div>`,
     isNum(paid) ? `<div class="stat"><b>${money(paid)}</b>flights, booked</div>`
       : `<div class="stat est"><b>~${money(s.flight_estimate_total_usd)}</b>flights, estimate only</div>`,
     `<div class="stat"><b>${nb} / ${bk.length}</b>booked</div>`,
@@ -200,8 +202,8 @@ function renderDayPanel() {
       <div class="dp-kicker">Day ${i + 1} · ${fmtDate(d.date)} <span class="tag r-${d.region}">${REGION_LABEL[d.region] || esc(d.region)}</span></div>
       <div class="view-only">
         <h3>${esc(d.place)}</h3>
-        <p class="overnight">🛏 ${esc(d.overnight)}${stay ? ` · night ${data.days.filter((x) => x.date >= stay.check_in && x.date <= d.date).length} of ${stay.nights}` : ''}</p>
-        ${(d.travel || []).length ? `<div class="move">${d.travel.map((t) => `<span class="mv ${t.optional ? 'opt' : ''}">${MODE_ICON[t.mode] || '•'} ${hrs(t.hours)} · ${esc(t.label)}${t.optional ? ' (optional)' : ''}</span>`).join('')}</div>` : ''}
+        <p class="overnight">🛏 ${esc(d.overnight)}${stay ? ` · night ${data.days.filter((x) => x.date >= stay.check_in && x.date <= d.date).length} of ${stay.nights}` : ''}${pickOf(stay) ? ` · <a href="#stay" data-stay="${data.stays.indexOf(stay)}">${pickOf(stay).status === 'booked' ? '✅' : '⭐'} ${esc(pickOf(stay).name)}</a>` : ''}</p>
+        ${(d.travel || []).length ? `<div class="move">${d.travel.map((t) => `<span class="mv ${t.optional ? 'opt' : ''}">${MODE_ICON[t.mode] || '•'} ${isNum(t.hours) ? hrs(t.hours) + ' · ' : ''}${esc(t.label)}${t.optional ? ' (optional)' : ''}</span>`).join('')}</div>` : ''}
         ${js.map(journeyHTML).join('')}
         <ul class="plan">${(d.plan || []).map((t) => `<li><span class="ic">${iconFor(t)}</span><span>${esc(t)}</span></li>`).join('')}</ul>
         ${w ? `<div class="wx">🌡️ <span><b>${isNum(w.high_f) ? `${w.high_f}° / ${w.low_f}°F` : '<span class="unknown">temps unknown</span>'}</b> July avg · ${esc(w.rain)}</span></div>` : ''}
@@ -325,6 +327,58 @@ function renderAllDays() {
     <span class="sw r-${d.region}"></span><span><b>${fmtDate(d.date)} · ${esc(d.place)}</b><small>${(d.plan || []).map(esc).join(' · ')}</small></span></button>`).join('')}</div>`;
 }
 
+
+/* ---------- where to stay ---------- */
+function renderStay() {
+  const stays = data.stays; if (stayIdx >= stays.length) stayIdx = 0;
+  const st = stays[stayIdx]; const p = placeById(st.place_id) || {};
+  const lb = data.summary.lodging_budget_per_night_usd || {};
+  const opts = (st.lodging_options || []).map((o, k) => ({ ...o, k, pn: isNum(o.price_total_usd) && o.price_nights ? Math.round(o.price_total_usd / o.price_nights) : null }));
+  const band = (pn) => (!isNum(pn) ? 'unknown' : isNum(lb.preferred) && pn <= lb.preferred ? 'ok' : isNum(lb.max) && pn <= lb.max ? 'mid' : 'hi');
+  const maxPN = Math.max(lb.max || 0, ...opts.map((o) => o.pn || 0)) * 1.08 || 1;
+  const rank = { booked: 0, favorite: 1, option: 2, fallback: 3, 'ruled out': 4 };
+  const sorted = [...opts].sort((a, b) => (rank[a.status] ?? 5) - (rank[b.status] ?? 5));
+  const chart = opts.some((o) => o.pn) ? `<div class="pchart card">
+      <div class="pc-title">Price per night <span class="note">(listed estimate ÷ nights; fees paid at the hotel, like extra beds, not included)</span></div>
+      ${sorted.map((o) => `<div class="pc-row"><span class="pc-name">${o.status === 'favorite' ? '⭐ ' : o.status === 'booked' ? '✅ ' : ''}${esc(o.name)}</span>
+        <span class="pc-track">${isNum(o.pn) ? `<i class="pc-bar b-${band(o.pn)}" style="width:${(o.pn / maxPN) * 100}%"></i><b>$${o.pn}</b>` : '<span class="unknown">unknown</span>'}</span></div>`).join('')}
+      <div class="pc-row pc-axis"><span></span><span class="pc-track">
+        ${isNum(lb.preferred) ? `<em style="left:${(lb.preferred / maxPN) * 100}%">$${lb.preferred} preferred</em>` : ''}
+        ${isNum(lb.max) ? `<em class="mx" style="left:${(lb.max / maxPN) * 100}%">$${lb.max} max</em>` : ''}</span></div></div>` : '';
+  const cards = sorted.map((o) => `<article class="lcard ${o.status === 'favorite' || o.status === 'booked' ? 'fav' : ''} ${o.status === 'ruled out' ? 'out' : ''}">
+      <div class="lc-top"><span class="plat ${slug(o.platform)}">${esc(o.platform || '')}</span><span class="view-only">${pill(o.status)}</span>
+        <span class="edit-only">${sel(`stays.${stayIdx}.lodging_options.${o.k}.status`, OPTION_STATUSES)}</span></div>
+      <h3>${o.status === 'favorite' ? '⭐ ' : ''}${esc(o.name)}</h3>
+      <div class="lc-price"><b>${isNum(o.price_total_usd) ? `~$${o.price_total_usd.toLocaleString('en-US')}` : '<span class="unknown">price unknown</span>'}</b>
+        ${o.price_nights ? `<span class="note">for ${o.price_nights} night${o.price_nights > 1 ? 's' : ''}</span>` : ''}
+        ${isNum(o.pn) ? `<span class="pn b-${band(o.pn)}">≈$${o.pn}/night</span>` : ''}</div>
+      <ul class="lc-facts">
+        ${o.rating ? `<li>★ ${esc(o.rating)}</li>` : ''}
+        ${o.beds ? `<li>🛏 ${esc(o.beds)}</li>` : ''}
+        <li>${o.pool ? '🏊 Pool' : '<span class="muted">No pool</span>'}</li></ul>
+      ${o.notes ? `<p class="lc-notes">${esc(o.notes)}</p>` : ''}
+      ${o.url ? `<a class="btn lc-go" href="${esc(o.url)}" target="_blank" rel="noopener">Open on ${esc(o.platform || 'site')} ↗</a>` : ''}
+    </article>`).join('');
+  $('#stay').innerHTML = `
+    <div class="sec-head"><div><h2>Where to stay</h2><p>Shortlist per base. Prices are estimates from Nov 27, 2026 searches, not quotes. ⭐ = current favorite.</p></div>
+      <div class="filters">${stays.map((s, i) => { const pk = pickOf(s); return `<button class="filt ${i === stayIdx ? 'on' : ''}" data-stay="${i}" type="button">${esc(s.place)} · ${s.nights}n${pk ? (pk.status === 'booked' ? ' ✅' : ' ⭐') : ''}</button>`; }).join('')}</div></div>
+    <div class="stay-head card">
+      ${p.photo ? `<img src="${esc(p.photo)}" alt="">` : ''}
+      <div><div class="dp-kicker">${fmtDate(st.check_in)} → ${fmtDate(st.check_out)} · ${st.nights} night${st.nights > 1 ? 's' : ''} ${pill(st.status)}</div>
+        <h3>${esc(st.place)}</h3><p class="note">${esc(st.notes || '')}</p></div></div>
+    ${opts.length ? `${chart}<div class="lgrid">${cards}</div>` : '<p class="note card">No options listed yet for this stay.</p>'}`;
+}
+
+function natureHTML() {
+  const nh = data.nature_highlights || []; if (!nh.length) return '';
+  return `<div class="nature">${nh.map((n) => {
+    const p = placeById(n.place_id); const di = n.day ? data.days.findIndex((d) => d.date === n.day.slice(0, 10)) : -1;
+    return `<div class="ncard">${p?.photo ? `<img src="${esc(p.photo)}" alt="" loading="lazy">` : ''}<div class="nb">
+      <div class="nt"><b>🌿 ${esc(n.name)}</b>${pill(n.status)}</div><div class="note">${esc(n.near)}${di >= 0 ? ` · <a href="#player" data-goto="${di}" data-scroll="1">Day ${di + 1}</a>` : ''}</div>
+      <div class="nd">${esc(n.detail)}</div></div></div>`;
+  }).join('')}</div>`;
+}
+
 /* ---------- places ---------- */
 function renderPlaces() {
   const groups = [['all', 'All'], ['taipei', 'Taipei'], ['south', 'South'], ['east', 'East coast'], ['transit', 'Getting there']];
@@ -332,6 +386,7 @@ function renderPlaces() {
   $('#places').innerHTML = `
     <div class="sec-head"><div><h2>Places</h2><p>Photos to picture it, videos to feel it. Tap a photo or day to fly there on the map.</p></div>
       <div class="filters">${groups.map(([k, v]) => `<button class="filt ${placeFilter === k ? 'on' : ''}" data-filter="${k}" type="button">${v}</button>`).join('')}</div></div>
+    ${placeFilter === 'all' ? natureHTML() : ''}
     <div class="pgrid">${list.map((p) => {
       const dv = daysWith(p.id);
       return `<article class="pcard"><div class="ph" data-goto="${dv[0] ?? ''}" data-scroll="1">${p.photo ? `<img src="${esc(p.photo)}" alt="${esc(p.name)}" loading="lazy">` : ''}
@@ -363,7 +418,7 @@ function renderPlan() {
 
   const stayRows = data.stays.map((st, i) => { const p = placeById(st.place_id) || {}; return `<div class="row"><span class="dot r-${p.region}"></span>
     <div><div class="t">${esc(st.place)} <span class="s">· ${st.nights} night${st.nights > 1 ? 's' : ''} · ${fmtDate(st.check_in)} → ${fmtDate(st.check_out)}</span></div>
-      <div class="x view-only">${esc(st.notes)}</div>${bkMeta(st, `stays.${i}`)}</div>
+      <div class="x view-only">${pickOf(st) ? `${pickOf(st).status === 'booked' ? '✅' : '⭐'} <b>${esc(pickOf(st).name)}</b> · ` : ''}${esc(st.notes)} ${(st.lodging_options || []).length ? `<a href="#stay" data-stay="${i}">${st.lodging_options.length} option${st.lodging_options.length > 1 ? 's' : ''} →</a>` : ''}</div>${bkMeta(st, `stays.${i}`)}</div>
     <div><span class="view-only">${pill(st.status)}</span><span class="edit-only">${sel(`stays.${i}.status`, BOOKING_STATUSES)}</span></div></div>`; }).join('');
   const groundRows = data.ground_transport.map((g, i) => `<div class="row"><span class="dot r-${data.days.find((d) => d.date === g.date)?.region}"></span>
     <div><div class="t">${/rail|train/i.test(g.mode) ? '🚄' : '🚗'} ${esc(g.mode)} <span class="s">· ${esc(g.from)} → ${esc(g.to)} · ${fmtDate(g.date)}</span></div>
@@ -446,7 +501,7 @@ function renderSaveBar() {
 
 function render({ keepMap = true } = {}) {
   document.body.classList.toggle('editing', editing);
-  renderHero(); renderScrubber(); renderDayPanel(); renderAllDays(); renderPlaces(); renderPlan(); renderInfo(); renderSaveBar();
+  renderHero(); renderScrubber(); renderDayPanel(); renderAllDays(); renderStay(); renderPlaces(); renderPlan(); renderInfo(); renderSaveBar();
   if (!keepMap) { drawMapLayers(); updateMap(false); }
 }
 
@@ -473,6 +528,7 @@ document.addEventListener('click', (e) => {
   const g = e.target.closest('[data-goto]');
   if (g && g.dataset.goto !== '') { e.preventDefault(); togglePlay(false); map?.closePopup(); goto(+g.dataset.goto, { scroll: !!g.dataset.scroll }); return; }
   const ph = e.target.closest('[data-photo]'); if (ph) { photoIdx = +ph.dataset.photo; renderDayPanel(); return; }
+  const sb = e.target.closest('[data-stay]'); if (sb) { stayIdx = +sb.dataset.stay; renderStay(); if (sb.tagName === 'A') { e.preventDefault(); $('#stay').scrollIntoView({ behavior: 'smooth' }); } return; }
   const f = e.target.closest('[data-filter]'); if (f) { placeFilter = f.dataset.filter; renderPlaces(); return; }
   if (e.target.id === 'add-item') { data.open_items.push({ task: 'New to-do', when: '', status: 'open' }); saveDraft(); render(); }
 });
