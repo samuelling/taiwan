@@ -24,6 +24,11 @@ If the other person saved changes while you had a draft open, the page warns you
 
 Open `data/trip.json` on GitHub, click the pencil icon, edit, and commit. Keep it valid JSON (commas between items, double quotes). If the page shows "Couldn't load data/trip.json", the JSON has a typo.
 
+## Photos, videos, map
+
+- `places` in `data/trip.json` lists every spot with a photo (Wikimedia Commons, each linked to its credit page), map coordinates, and a `video_query` used for the ▶ Videos button (a YouTube search). Add `"video_url"` to a place to point the button at one specific video instead.
+- Each day's `places` decides which photos and pins show for that day; `travel` drives the hours-on-the-move bars; `routes` draws the (approximate) lines on the map.
+
 ## Data rules
 
 - Nothing is booked until its `status` is `"booked"`. Flight prices are Google Flights estimates from Nov 27, 2026, not quotes.

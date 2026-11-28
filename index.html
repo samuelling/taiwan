@@ -5,53 +5,73 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Taiwan 2027 · family trip</title>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏮</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header class="masthead">
-  <div class="wrap">
-    <p class="eyebrow">Ling family · summer 2027</p>
-    <h1 id="title">Taiwan family trip</h1>
-    <div id="status-banner" class="banner"></div>
+
+<header class="hero">
+  <div class="hero-strip" id="hero-strip"></div>
+  <div class="hero-text">
+    <div class="wrap">
+      <div class="hero-top">
+        <span class="countdown" id="countdown"></span>
+        <span class="status-line" id="status-line"></span>
+      </div>
+      <h1 id="title">Taiwan family trip</h1>
+      <div class="stat-chips" id="hero-stats"></div>
+    </div>
   </div>
 </header>
 
 <nav class="tabs" aria-label="Sections">
   <div class="wrap tabs-inner">
-    <a href="#glance">At a glance</a>
-    <a href="#timeline">Timeline</a>
-    <a href="#days">Day by day</a>
-    <a href="#bookings">Bookings</a>
-    <a href="#checklist">Checklist</a>
-    <a href="#weather">Weather &amp; risks</a>
-    <a href="#sources">Sources</a>
-    <button id="edit-toggle" class="btn btn-edit" type="button" aria-pressed="false">Edit</button>
+    <a href="#player">▶ Play the trip</a>
+    <a href="#places">Places</a>
+    <a href="#plan">Book &amp; do</a>
+    <a href="#info">Good to know</a>
+    <button id="edit-toggle" class="btn btn-edit" type="button" aria-pressed="false">✎ Edit</button>
   </div>
 </nav>
 
 <main class="wrap">
   <div id="stale-warning" class="warn" hidden></div>
-  <section id="glance"></section>
-  <section id="timeline"></section>
-  <section id="days"></section>
-  <section id="bookings"></section>
-  <section id="checklist"></section>
-  <section id="weather"></section>
-  <section id="sources"></section>
+
+  <section id="player">
+    <div class="sec-head">
+      <h2>Play the trip</h2>
+      <div class="controls">
+        <button class="btn icon" id="prev-day" type="button" aria-label="Previous day">◀</button>
+        <button class="btn btn-play" id="play" type="button">▶ Play</button>
+        <button class="btn icon" id="next-day" type="button" aria-label="Next day">▶</button>
+      </div>
+    </div>
+    <div id="scrubber" class="scrubber"></div>
+    <div class="player-body">
+      <div class="map-wrap"><div id="map" aria-label="Map of the trip"></div><div class="map-legend" id="map-legend"></div></div>
+      <aside id="daypanel" class="daypanel" aria-live="polite"></aside>
+    </div>
+    <details class="fold" id="alldays"><summary>All days as a list</summary><div id="alldays-body"></div></details>
+  </section>
+
+  <section id="places"></section>
+  <section id="plan"></section>
+  <section id="info"></section>
   <noscript><p>This dashboard needs JavaScript. The raw plan is in <a href="data/trip.json">data/trip.json</a>.</p></noscript>
 </main>
 
 <footer class="wrap foot">
-  <p>All data lives in <a href="data/trip.json">data/trip.json</a>; this page only lays it out.
-  <span id="updated"></span></p>
+  <p>Everything on this page comes from <a href="data/trip.json">data/trip.json</a>. <span id="photo-note"></span> <span id="updated"></span></p>
 </footer>
 
 <div id="savebar" class="savebar" hidden>
   <div class="wrap savebar-inner">
     <div class="savebar-text">
       <strong id="change-count">Unsaved changes</strong>
-      <span>These live only in this browser until you save them to GitHub:
-      <b>Copy</b>, then <b>Open GitHub editor</b>, select all, paste, and <b>Commit changes</b>. The site updates in about a minute.</span>
+      <span>Only in this browser so far. <b>Copy</b>, then <b>Open GitHub editor</b>, select all, paste, <b>Commit changes</b>. Live in about a minute.</span>
     </div>
     <div class="savebar-actions">
       <button class="btn btn-primary" id="copy-json" type="button">Copy data.json</button>
@@ -62,6 +82,7 @@
   </div>
 </div>
 
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
 <script src="app.js"></script>
 </body>
 </html>

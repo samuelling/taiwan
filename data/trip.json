@@ -5,7 +5,8 @@
     "status": "Draft plan. Nothing is booked. Flight prices are Google Flights estimates from a Nov 27, 2026 search and will change.",
     "currency": "USD",
     "note_for_builder": "Every item carries a status. Show estimates and unconfirmed items differently from confirmed ones. Do not present estimates as quotes.",
-    "updated": "2026-11-27"
+    "updated": "2026-11-27",
+    "note_on_photos": "Photos are from Wikimedia Commons (each links to its file page for credit and license). Video buttons open a YouTube search. Map routes are drawn approximately."
   },
   "travelers": {
     "count": 5,
@@ -109,7 +110,9 @@
       "plan": [
         "Head to Logan in the late evening",
         "Cathay nonstop to Hong Kong boards around 1 AM, departs 1:45 AM Saturday"
-      ]
+      ],
+      "places": [],
+      "travel": []
     },
     {
       "date": "2027-06-26",
@@ -119,6 +122,14 @@
       "overnight": "In flight",
       "plan": [
         "In the air; crossing the date line skips Saturday"
+      ],
+      "places": [],
+      "travel": [
+        {
+          "mode": "flight",
+          "hours": 15.3,
+          "label": "BOS → HKG"
+        }
       ]
     },
     {
@@ -131,6 +142,23 @@
         "Land Hong Kong about 5 AM, connect (about 3 hours)",
         "Land TPE 9:50 AM",
         "Check in, nap, easy dinner"
+      ],
+      "places": [
+        "hkg",
+        "tpe",
+        "taipei"
+      ],
+      "travel": [
+        {
+          "mode": "layover",
+          "hours": 3,
+          "label": "Hong Kong connection"
+        },
+        {
+          "mode": "flight",
+          "hours": 1.75,
+          "label": "HKG → TPE"
+        }
       ]
     },
     {
@@ -143,7 +171,12 @@
         "Jet-lag day",
         "Birthday time with family",
         "National Palace Museum"
-      ]
+      ],
+      "places": [
+        "npm",
+        "taipei"
+      ],
+      "travel": []
     },
     {
       "date": "2027-06-29",
@@ -153,7 +186,11 @@
       "overnight": "Taipei",
       "plan": [
         "Suggested main 80th birthday celebration"
-      ]
+      ],
+      "places": [
+        "taipei"
+      ],
+      "travel": []
     },
     {
       "date": "2027-06-30",
@@ -165,7 +202,13 @@
         "Art museums",
         "Gardens (Lin Family Mansion and Garden)",
         "Tea houses at Maokong or Pinglin"
-      ]
+      ],
+      "places": [
+        "tfam",
+        "linfamily",
+        "maokong"
+      ],
+      "travel": []
     },
     {
       "date": "2027-07-01",
@@ -177,6 +220,18 @@
         "High-speed rail Taipei to Zuoying, about 90 min",
         "Pier-2 Art Center",
         "Night market"
+      ],
+      "places": [
+        "hsr",
+        "pier2",
+        "kaohsiung"
+      ],
+      "travel": [
+        {
+          "mode": "rail",
+          "hours": 1.5,
+          "label": "High-speed rail to Zuoying"
+        }
       ]
     },
     {
@@ -189,7 +244,13 @@
         "One thing in the morning: Weiwuying or the Kaohsiung Museum of Fine Arts",
         "Slow afternoon; Lotus Pond at sunset",
         "Check Weiwuying evening programming"
-      ]
+      ],
+      "places": [
+        "weiwuying",
+        "kmfa",
+        "lotus"
+      ],
+      "travel": []
     },
     {
       "date": "2027-07-03",
@@ -201,6 +262,16 @@
         "Pick up 7-seat rental car in Kaohsiung",
         "Drive to Kenting, about 2 hours",
         "Beach"
+      ],
+      "places": [
+        "kenting"
+      ],
+      "travel": [
+        {
+          "mode": "car",
+          "hours": 2,
+          "label": "Drive to Kenting"
+        }
       ]
     },
     {
@@ -212,7 +283,12 @@
       "plan": [
         "Beach morning",
         "Guided night tide-pool walk at Houbihu (meet about 7:30-8:00 PM)"
-      ]
+      ],
+      "places": [
+        "houbihu",
+        "kenting"
+      ],
+      "travel": []
     },
     {
       "date": "2027-07-05",
@@ -223,7 +299,12 @@
       "plan": [
         "Free day",
         "Low-tide pools (check tide tables)"
-      ]
+      ],
+      "places": [
+        "kenting",
+        "houbihu"
+      ],
+      "travel": []
     },
     {
       "date": "2027-07-06",
@@ -236,6 +317,19 @@
         "Jinlun Bridge viewpoint",
         "Lunch at Taitung Railway Art Village (about 20 min from Dulan)",
         "Evening around Dulan Sugar Factory and Dulan Beach"
+      ],
+      "places": [
+        "southlink",
+        "jinlun",
+        "railart",
+        "dulansugar"
+      ],
+      "travel": [
+        {
+          "mode": "car",
+          "hours": 2.25,
+          "label": "South Link Highway to Dulan"
+        }
       ]
     },
     {
@@ -248,6 +342,17 @@
         "Day loop inland: Luye tea plateau",
         "Chishang Brown Boulevard rice fields (about 1h15 each way from Dulan)",
         "Back to Dulan for dinner"
+      ],
+      "places": [
+        "luye",
+        "chishang"
+      ],
+      "travel": [
+        {
+          "mode": "car",
+          "hours": 2.5,
+          "label": "Valley loop, about 1h15 each way"
+        }
       ]
     },
     {
@@ -259,6 +364,18 @@
       "plan": [
         "Free day: beach, cafes, art spaces",
         "Optional drive up the coast to the Sanxiantai footbridge (about 1 hour each way)"
+      ],
+      "places": [
+        "dulan",
+        "sanxiantai"
+      ],
+      "travel": [
+        {
+          "mode": "car",
+          "hours": 2,
+          "label": "Sanxiantai and back",
+          "optional": true
+        }
       ]
     },
     {
@@ -271,6 +388,16 @@
         "Drop car in Taitung",
         "Train to Taipei (fastest about 3.5 hours) or short flight Taitung to Songshan",
         "Last dinner with family"
+      ],
+      "places": [
+        "taipei"
+      ],
+      "travel": [
+        {
+          "mode": "rail",
+          "hours": 3.5,
+          "label": "Train Taitung → Taipei"
+        }
       ]
     },
     {
@@ -283,6 +410,27 @@
         "Depart TPE 12:00 PM",
         "About 5 hours to connect in Hong Kong",
         "Land BOS 11:05 PM"
+      ],
+      "places": [
+        "tpe",
+        "hkg"
+      ],
+      "travel": [
+        {
+          "mode": "flight",
+          "hours": 1.9,
+          "label": "TPE → HKG"
+        },
+        {
+          "mode": "layover",
+          "hours": 5,
+          "label": "Hong Kong connection"
+        },
+        {
+          "mode": "flight",
+          "hours": 16.1,
+          "label": "HKG → BOS"
+        }
       ]
     }
   ],
@@ -293,7 +441,8 @@
       "check_out": "2027-07-01",
       "nights": 4,
       "status": "to book",
-      "notes": "Two rooms or a family suite. Ask for early check-in (land 9:50 AM)"
+      "notes": "Two rooms or a family suite. Ask for early check-in (land 9:50 AM)",
+      "place_id": "taipei"
     },
     {
       "place": "Kaohsiung",
@@ -301,7 +450,8 @@
       "check_out": "2027-07-03",
       "nights": 2,
       "status": "to book",
-      "notes": "A pool helps on hot afternoons"
+      "notes": "A pool helps on hot afternoons",
+      "place_id": "kaohsiung"
     },
     {
       "place": "Kenting",
@@ -309,7 +459,8 @@
       "check_out": "2027-07-06",
       "nights": 3,
       "status": "to book",
-      "notes": "Near Houbihu makes the night tide-pool walk easy"
+      "notes": "Near Houbihu makes the night tide-pool walk easy",
+      "place_id": "kenting"
     },
     {
       "place": "Dulan",
@@ -317,7 +468,8 @@
       "check_out": "2027-07-09",
       "nights": 3,
       "status": "to book",
-      "notes": "Base for the east coast and the inland valley. Mostly guesthouses; confirm space for 5."
+      "notes": "Base for the east coast and the inland valley. Mostly guesthouses; confirm space for 5.",
+      "place_id": "dulan"
     },
     {
       "place": "Taipei",
@@ -325,7 +477,8 @@
       "check_out": "2027-07-10",
       "nights": 1,
       "status": "to book",
-      "notes": "Easy airport-train ride to TPE"
+      "notes": "Easy airport-train ride to TPE",
+      "place_id": "taipei"
     }
   ],
   "ground_transport": [
@@ -555,6 +708,558 @@
     {
       "option": "Turkish Airlines via Istanbul",
       "detail": "11.5-hour Istanbul layover out, 2 nights in Istanbul back; evening departure; $8,220 for 5 (Ecofly). Dropped for a shorter route and 2 more nights in Taiwan."
+    }
+  ],
+  "places": [
+    {
+      "id": "taipei",
+      "name": "Taipei",
+      "region": "taipei",
+      "kind": "base",
+      "lat": 25.0375,
+      "lon": 121.5625,
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Taipei_Skyline_2022.06.29.jpg/960px-Taipei_Skyline_2022.06.29.jpg",
+      "photo_page": "https://commons.wikimedia.org/wiki/File:Taipei_Skyline_2022.06.29.jpg",
+      "video_query": "Taipei walking tour 4K",
+      "wiki": "https://en.wikipedia.org/wiki/Taipei",
+      "weather": "Taipei"
+    },
+    {
+      "id": "npm",
+      "name": "National Palace Museum",
+      "region": "taipei",
+      "kind": "sight",
+      "lat": 25.1022,
+      "lon": 121.5486,
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Taipei_Taiwan_National-Palace-Museum-01.jpg/960px-Taipei_Taiwan_National-Palace-Museum-01.jpg",
+      "photo_page": "https://commons.wikimedia.org/wiki/File:Taipei_Taiwan_National-Palace-Museum-01.jpg",
+      "video_query": "National Palace Museum Taipei tour",
+      "wiki": "https://en.wikipedia.org/wiki/National_Palace_Museum"
+    },
+    {
+      "id": "tfam",
+      "name": "Taipei Fine Arts Museum",
+      "region": "taipei",
+      "kind": "sight",
+      "lat": 25.0725,
+      "lon": 121.5247,
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Taipei_Fine_Arts_Museum_20150919.jpg/960px-Taipei_Fine_Arts_Museum_20150919.jpg",
+      "photo_page": "https://commons.wikimedia.org/wiki/File:Taipei_Fine_Arts_Museum_20150919.jpg",
+      "video_query": "Taipei Fine Arts Museum",
+      "wiki": "https://en.wikipedia.org/wiki/Taipei_Fine_Arts_Museum"
+    },
+    {
+      "id": "linfamily",
+      "name": "Lin Family Mansion and Garden",
+      "region": "taipei",
+      "kind": "sight",
+      "lat": 25.0103,
+      "lon": 121.4556,
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Lin_Family_Mansion_and_Garden_2006-6-28_11-16-18_0048.jpg/500px-Lin_Family_Mansion_and_Garden_2006-6-28_11-16-18_0048.jpg",
+      "photo_page": "https://commons.wikimedia.org/wiki/File:Lin_Family_Mansion_and_Garden_2006-6-28_11-16-18_0048.jpg",
+      "video_query": "Lin Family Mansion and Garden Banqiao",
+      "wiki": "https://en.wikipedia.org/wiki/Lin_Family_Mansion_and_Garden"
+    },
+    {
+      "id": "maokong",
+      "name": "Maokong tea houses",
+      "region": "taipei",
+      "kind": "sight",
+      "lat": 24.968,
+      "lon": 121.588,
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Taipei_101_from_teahouse_in_Maokong.jpg/960px-Taipei_101_from_teahouse_in_Maokong.jpg",
+      "photo_page": "https://commons.wikimedia.org/wiki/File:Taipei_101_from_teahouse_in_Maokong.jpg",
+      "video_query": "Maokong gondola tea house",
+      "wiki": "https://en.wikipedia.org/wiki/Maokong",
+      "photo_caption": "Taipei 101 seen from a Maokong tea house"
+    },
+    {
+      "id": "hsr",
+      "name": "High-speed rail",
+      "region": "south",
+      "kind": "transport",
+      "lat": null,
+      "lon": null,
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/THSR_700T_TR17_20130907.jpg/960px-THSR_700T_TR17_20130907.jpg",
+      "photo_page": "https://commons.wikimedia.org/wiki/File:THSR_700T_TR17_20130907.jpg",
+      "video_query": "Taiwan High Speed Rail Taipei to Kaohsiung ride",
+      "wiki": "https://en.wikipedia.org/wiki/Taiwan_High_Speed_Rail"
+    },
+    {
+      "id": "kaohsiung",
+      "name": "Kaohsiung",
+      "region": "south",
+      "kind": "base",
+      "lat": 22.615,
+      "lon": 120.2975,
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Cityscape_of_Kaohsiung%2C_Taiwan_202303.jpg/960px-Cityscape_of_Kaohsiung%2C_Taiwan_202303.jpg",
+      "photo_page": "https://commons.wikimedia.org/wiki/File:Cityscape_of_Kaohsiung,_Taiwan_202303.jpg",
+      "video_query": "Kaohsiung walking tour 4K",
+      "wiki": "https://en.wikipedia.org/wiki/Kaohsiung",
+      "weather": "Kaohsiung"
+    },
+    {
+      "id": "pier2",
+      "name": "Pier-2 Art Center",
+      "region": "south",
+      "kind": "sight",
+      "lat": 22.6199,
+      "lon": 120.2817,
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Pier-2_Art_Center.jpg/960px-Pier-2_Art_Center.jpg",
+      "photo_page": "https://commons.wikimedia.org/wiki/File:Pier-2_Art_Center.jpg",
+      "video_query": "Pier-2 Art Center Kaohsiung",
+      "wiki": "https://en.wikipedia.org/wiki/Pier-2_Art_Center"
+    },
+    {
+      "id": "weiwuying",
+      "name": "Weiwuying arts center",
+      "region": "south",
+      "kind": "sight",
+      "lat": 22.6232,
+      "lon": 120.3425,
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Wei-Wu-Ying_Center_for_the_Arts_01.jpg/960px-Wei-Wu-Ying_Center_for_the_Arts_01.jpg",
+      "photo_page": "https://commons.wikimedia.org/wiki/File:Wei-Wu-Ying_Center_for_the_Arts_01.jpg",
+      "video_query": "Weiwuying National Kaohsiung Center for the Arts",
+      "wiki": "https://en.wikipedia.org/wiki/National_Kaohsiung_Center_for_the_Arts"
+    },
+    {
+      "id": "kmfa",
+      "name": "Kaohsiung Museum of Fine Arts",
+      "region": "south",
+      "kind": "sight",
+      "lat": 22.6564,
+      "lon": 120.2863,
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/%E9%AB%98%E9%9B%84%E5%B8%82%E7%AB%8B%E7%BE%8E%E8%A1%93%E9%A4%A820240704.jpg/960px-%E9%AB%98%E9%9B%84%E5%B8%82%E7%AB%8B%E7%BE%8E%E8%A1%93%E9%A4%A820240704.jpg",
+      "photo_page": "https://commons.wikimedia.org/wiki/File:%E9%AB%98%E9%9B%84%E5%B8%82%E7%AB%8B%E7%BE%8E%E8%A1%93%E9%A4%A820240704.jpg",
+      "video_query": "Kaohsiung Museum of Fine Arts",
+      "wiki": "https://en.wikipedia.org/wiki/Kaohsiung_Museum_of_Fine_Arts"
+    },
+    {
+      "id": "lotus",
+      "name": "Lotus Pond",
+      "region": "south",
+      "kind": "sight",
+      "lat": 22.681,
+      "lon": 120.296,
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Kaohsiung_Taiwan_Dragon-and-Tiger-Pagodas-01.jpg/960px-Kaohsiung_Taiwan_Dragon-and-Tiger-Pagodas-01.jpg",
+      "photo_page": "https://commons.wikimedia.org/wiki/File:Kaohsiung_Taiwan_Dragon-and-Tiger-Pagodas-01.jpg",
+      "video_query": "Lotus Pond Kaohsiung sunset Dragon Tiger Pagodas",
+      "photo_caption": "Dragon and Tiger Pagodas on Lotus Pond",
+      "coords_approx": true
+    },
+    {
+      "id": "kenting",
+      "name": "Kenting",
+      "region": "south",
+      "kind": "base",
+      "lat": 21.946,
+      "lon": 120.795,
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Maobitou_Cape_01.jpg/960px-Maobitou_Cape_01.jpg",
+      "photo_page": "https://commons.wikimedia.org/wiki/File:Maobitou_Cape_01.jpg",
+      "video_query": "Kenting Taiwan beach 4K",
+      "wiki": "https://en.wikipedia.org/wiki/Kenting_National_Park",
+      "photo_caption": "Maobitou Cape, Kenting National Park",
+      "weather": "Kenting",
+      "coords_approx": true
+    },
+    {
+      "id": "houbihu",
+      "name": "Houbihu tide pools",
+      "region": "south",
+      "kind": "sight",
+      "lat": 21.944,
+      "lon": 120.744,
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/202602_Maobitou_and_Houbihu_Bay.jpg/960px-202602_Maobitou_and_Houbihu_Bay.jpg",
+      "photo_page": "https://commons.wikimedia.org/wiki/File:202602_Maobitou_and_Houbihu_Bay.jpg",
+      "video_query": "Houbihu night tide pool tour Kenting",
+      "photo_caption": "Houbihu Bay and Maobitou",
+      "coords_approx": true
+    },
+    {
+      "id": "southlink",
+      "name": "South Link Highway",
+      "region": "east",
+      "kind": "transport",
+      "lat": null,
+      "lon": null,
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/%E5%8F%B0%E6%9D%B1%E7%B8%A3%E5%A4%A7%E6%AD%A6%E9%84%89_%E5%8F%B09%E7%B7%9A_%E5%8D%97%E8%BF%B4%E5%85%AC%E8%B7%AF_-_panoramio.jpg/960px-%E5%8F%B0%E6%9D%B1%E7%B8%A3%E5%A4%A7%E6%AD%A6%E9%84%89_%E5%8F%B09%E7%B7%9A_%E5%8D%97%E8%BF%B4%E5%85%AC%E8%B7%AF_-_panoramio.jpg",
+      "photo_page": "https://commons.wikimedia.org/wiki/File:%E5%8F%B0%E6%9D%B1%E7%B8%A3%E5%A4%A7%E6%AD%A6%E9%84%89_%E5%8F%B09%E7%B7%9A_%E5%8D%97%E8%BF%B4%E5%85%AC%E8%B7%AF_-_panoramio.jpg",
+      "video_query": "South Link Highway Taiwan drive",
+      "wiki": "https://en.wikipedia.org/wiki/South_Link_Highway"
+    },
+    {
+      "id": "jinlun",
+      "name": "Jinlun Bridge viewpoint",
+      "region": "east",
+      "kind": "sight",
+      "lat": 22.53,
+      "lon": 120.97,
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Jinlun_Bridge04.jpg/960px-Jinlun_Bridge04.jpg",
+      "photo_page": "https://commons.wikimedia.org/wiki/File:Jinlun_Bridge04.jpg",
+      "video_query": "Jinlun Bridge Taitung",
+      "coords_approx": true
+    },
+    {
+      "id": "railart",
+      "name": "Taitung Railway Art Village",
+      "region": "east",
+      "kind": "sight",
+      "lat": 22.7534,
+      "lon": 121.146,
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/TRA_Old_Taitung_Station_semaphore_signal_20070206a.jpg/960px-TRA_Old_Taitung_Station_semaphore_signal_20070206a.jpg",
+      "photo_page": "https://commons.wikimedia.org/wiki/File:TRA_Old_Taitung_Station_semaphore_signal_20070206a.jpg",
+      "video_query": "Taitung Railway Art Village",
+      "wiki": "https://en.wikipedia.org/wiki/Taitung_Railway_Art_Village"
+    },
+    {
+      "id": "dulan",
+      "name": "Dulan",
+      "region": "east",
+      "kind": "base",
+      "lat": 22.876,
+      "lon": 121.233,
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Seascape_looking_towards_Jinzun_on_a_sunny_day_in_August.jpg/960px-Seascape_looking_towards_Jinzun_on_a_sunny_day_in_August.jpg",
+      "photo_page": "https://commons.wikimedia.org/wiki/File:Seascape_looking_towards_Jinzun_on_a_sunny_day_in_August.jpg",
+      "video_query": "Dulan Taitung",
+      "wiki": "https://en.wikipedia.org/wiki/Donghe,_Taitung",
+      "photo_caption": "The coast just north of Dulan",
+      "weather": "Taitung (near Dulan)",
+      "coords_approx": true
+    },
+    {
+      "id": "dulansugar",
+      "name": "Dulan Sugar Factory",
+      "region": "east",
+      "kind": "sight",
+      "lat": 22.874,
+      "lon": 121.232,
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Dulan_Taiwan_Sugar-Factory-01.jpg/960px-Dulan_Taiwan_Sugar-Factory-01.jpg",
+      "photo_page": "https://commons.wikimedia.org/wiki/File:Dulan_Taiwan_Sugar-Factory-01.jpg",
+      "video_query": "Dulan Sugar Factory Taitung",
+      "coords_approx": true
+    },
+    {
+      "id": "luye",
+      "name": "Luye tea plateau",
+      "region": "east",
+      "kind": "sight",
+      "lat": 22.913,
+      "lon": 121.135,
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Hot_air_balloons_at_Luye%2C_Taitung_20130813_03.jpg/960px-Hot_air_balloons_at_Luye%2C_Taitung_20130813_03.jpg",
+      "photo_page": "https://commons.wikimedia.org/wiki/File:Hot_air_balloons_at_Luye,_Taitung_20130813_03.jpg",
+      "video_query": "Luye Highland Taitung hot air balloon",
+      "wiki": "https://en.wikipedia.org/wiki/Luye",
+      "photo_caption": "Hot-air balloons over Luye",
+      "coords_approx": true
+    },
+    {
+      "id": "chishang",
+      "name": "Chishang Brown Boulevard",
+      "region": "east",
+      "kind": "sight",
+      "lat": 23.1,
+      "lon": 121.235,
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/The_Brown_Boulevard_Chishang_Taitung.jpg/960px-The_Brown_Boulevard_Chishang_Taitung.jpg",
+      "photo_page": "https://commons.wikimedia.org/wiki/File:The_Brown_Boulevard_Chishang_Taitung.jpg",
+      "video_query": "Chishang Brown Boulevard bike ride",
+      "wiki": "https://en.wikipedia.org/wiki/Chihshang,_Taitung",
+      "coords_approx": true
+    },
+    {
+      "id": "sanxiantai",
+      "name": "Sanxiantai footbridge",
+      "region": "east",
+      "kind": "sight",
+      "lat": 23.1248,
+      "lon": 121.4165,
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Sanxiantai_Eight-arch_Bridge_on_7_October_2011.jpg/960px-Sanxiantai_Eight-arch_Bridge_on_7_October_2011.jpg",
+      "photo_page": "https://commons.wikimedia.org/wiki/File:Sanxiantai_Eight-arch_Bridge_on_7_October_2011.jpg",
+      "video_query": "Sanxiantai bridge Taitung",
+      "wiki": "https://en.wikipedia.org/wiki/Sanxiantai"
+    },
+    {
+      "id": "tpe",
+      "name": "Taoyuan Airport (TPE)",
+      "region": "transit",
+      "kind": "airport",
+      "lat": 25.0764,
+      "lon": 121.2239,
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Exterior_of_Terminal_1%2C_Taoyuan_Airport_20141230.jpg/960px-Exterior_of_Terminal_1%2C_Taoyuan_Airport_20141230.jpg",
+      "photo_page": "https://commons.wikimedia.org/wiki/File:Exterior_of_Terminal_1,_Taoyuan_Airport_20141230.jpg",
+      "video_query": "Taoyuan airport arrival guide",
+      "wiki": "https://en.wikipedia.org/wiki/Taoyuan_International_Airport"
+    },
+    {
+      "id": "hkg",
+      "name": "Hong Kong Airport (HKG)",
+      "region": "transit",
+      "kind": "airport",
+      "lat": 22.3089,
+      "lon": 113.9144,
+      "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Hong_Kong_International_Airport_Terminal_2_interior_2019.jpg/960px-Hong_Kong_International_Airport_Terminal_2_interior_2019.jpg",
+      "photo_page": "https://commons.wikimedia.org/wiki/File:Hong_Kong_International_Airport_Terminal_2_interior_2019.jpg",
+      "video_query": "Hong Kong airport transfer walkthrough",
+      "wiki": "https://en.wikipedia.org/wiki/Hong_Kong_International_Airport"
+    }
+  ],
+  "airports": {
+    "BOS": {
+      "name": "Boston Logan",
+      "tz": -4
+    },
+    "HKG": {
+      "name": "Hong Kong",
+      "tz": 8
+    },
+    "TPE": {
+      "name": "Taipei Taoyuan",
+      "tz": 8
+    }
+  },
+  "routes": [
+    {
+      "date": "2027-06-27",
+      "mode": "flight",
+      "label": "HKG → TPE",
+      "path": [
+        [
+          22.3089,
+          113.9144
+        ],
+        [
+          25.0764,
+          121.2239
+        ]
+      ]
+    },
+    {
+      "date": "2027-06-27",
+      "mode": "car",
+      "label": "Airport → Taipei",
+      "path": [
+        [
+          25.0764,
+          121.2239
+        ],
+        [
+          25.0375,
+          121.5625
+        ]
+      ]
+    },
+    {
+      "date": "2027-07-01",
+      "mode": "rail",
+      "label": "High-speed rail",
+      "path": [
+        [
+          25.0478,
+          121.517
+        ],
+        [
+          24.112,
+          120.6155
+        ],
+        [
+          22.925,
+          120.2856
+        ],
+        [
+          22.6873,
+          120.3074
+        ],
+        [
+          22.615,
+          120.2975
+        ]
+      ]
+    },
+    {
+      "date": "2027-07-03",
+      "mode": "car",
+      "label": "Drive to Kenting",
+      "path": [
+        [
+          22.615,
+          120.2975
+        ],
+        [
+          22.366,
+          120.594
+        ],
+        [
+          22.19,
+          120.68
+        ],
+        [
+          22.0,
+          120.745
+        ],
+        [
+          21.946,
+          120.795
+        ]
+      ]
+    },
+    {
+      "date": "2027-07-06",
+      "mode": "car",
+      "label": "South Link Highway",
+      "path": [
+        [
+          21.946,
+          120.795
+        ],
+        [
+          22.0,
+          120.745
+        ],
+        [
+          22.19,
+          120.68
+        ],
+        [
+          22.24,
+          120.8
+        ],
+        [
+          22.3,
+          120.89
+        ],
+        [
+          22.41,
+          120.92
+        ],
+        [
+          22.53,
+          120.97
+        ],
+        [
+          22.61,
+          121.0
+        ],
+        [
+          22.7534,
+          121.146
+        ],
+        [
+          22.876,
+          121.233
+        ]
+      ]
+    },
+    {
+      "date": "2027-07-07",
+      "mode": "car",
+      "label": "Valley loop",
+      "path": [
+        [
+          22.876,
+          121.233
+        ],
+        [
+          22.8,
+          121.17
+        ],
+        [
+          22.913,
+          121.135
+        ],
+        [
+          23.05,
+          121.16
+        ],
+        [
+          23.1,
+          121.235
+        ]
+      ]
+    },
+    {
+      "date": "2027-07-08",
+      "mode": "car",
+      "label": "Sanxiantai (optional)",
+      "optional": true,
+      "path": [
+        [
+          22.876,
+          121.233
+        ],
+        [
+          23.0,
+          121.32
+        ],
+        [
+          23.1248,
+          121.4165
+        ]
+      ]
+    },
+    {
+      "date": "2027-07-09",
+      "mode": "rail",
+      "label": "Train to Taipei",
+      "path": [
+        [
+          22.876,
+          121.233
+        ],
+        [
+          22.793,
+          121.123
+        ],
+        [
+          23.05,
+          121.16
+        ],
+        [
+          23.12,
+          121.22
+        ],
+        [
+          23.33,
+          121.31
+        ],
+        [
+          23.99,
+          121.6
+        ],
+        [
+          24.3,
+          121.75
+        ],
+        [
+          24.6,
+          121.85
+        ],
+        [
+          24.75,
+          121.75
+        ],
+        [
+          25.11,
+          121.81
+        ],
+        [
+          25.0478,
+          121.517
+        ]
+      ]
+    },
+    {
+      "date": "2027-07-10",
+      "mode": "flight",
+      "label": "TPE → HKG",
+      "path": [
+        [
+          25.0764,
+          121.2239
+        ],
+        [
+          22.3089,
+          113.9144
+        ]
+      ]
     }
   ]
 }
