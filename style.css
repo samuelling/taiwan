@@ -16,8 +16,8 @@
   --unknown-bg: #f1ede8;  --unknown-fg: #7a716a;
   --radius: 18px;
   --shadow: 0 1px 2px rgba(40,30,20,.06), 0 8px 24px rgba(40,30,20,.07);
-  --display: "Bricolage Grotesque", "Inter", system-ui, sans-serif;
-  --sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --display: "Fredoka", "Nunito", system-ui, sans-serif;
+  --sans: "Nunito", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
 }
 @media (prefers-color-scheme: dark) {
   :root {
@@ -37,7 +37,7 @@ body { margin: 0; background: var(--paper); color: var(--ink); font: 15.5px/1.5 
 a { color: var(--accent); }
 img { display: block; max-width: 100%; }
 .wrap { max-width: 1240px; margin: 0 auto; padding: 0 20px; }
-h1, h2, h3 { font-family: var(--display); letter-spacing: -.01em; }
+h1, h2, h3 { font-family: var(--display); letter-spacing: 0; }
 h2 { font-size: clamp(26px, 3.4vw, 34px); margin: 0; font-weight: 800; }
 h3 { font-size: 18px; margin: 0; font-weight: 700; }
 .muted, .note { color: var(--muted); }
@@ -56,7 +56,7 @@ h3 { font-size: 18px; margin: 0; font-weight: 700; }
 .hero-panel .band { position: absolute; left: 0; right: 0; top: 0; height: 6px; }
 .hero-text { position: absolute; inset: auto 0 0 0; padding: 70px 0 22px; background: linear-gradient(transparent, rgba(10,14,18,.8) 45%); pointer-events: none; }
 .hero-text a, .hero-text button, .hero-text textarea { pointer-events: auto; }
-.hero h1 { margin: 6px 0 10px; font-size: clamp(32px, 5.4vw, 60px); line-height: 1; font-weight: 800; }
+.hero h1 { margin: 6px 0 10px; font-size: clamp(34px, 5.8vw, 66px); line-height: 1; font-weight: 700; text-shadow: 0 3px 0 rgba(229,72,77,.55), 0 6px 24px rgba(0,0,0,.35); }
 .hero-top { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
 .countdown { background: var(--accent); color: #fff; font-weight: 700; font-size: 13px; padding: 4px 12px; border-radius: 999px; }
 .status-line { font-size: 13px; padding: 4px 12px; border-radius: 999px; background: rgba(255,214,102,.22); color: #ffe9a8; border: 1px dashed rgba(255,233,168,.6); pointer-events: auto; }
@@ -69,7 +69,7 @@ h3 { font-size: 18px; margin: 0; font-weight: 700; }
 /* ---------- nav ---------- */
 .tabs { position: sticky; top: 0; z-index: 1000; background: color-mix(in srgb, var(--paper) 88%, transparent); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
 .tabs-inner { display: flex; gap: 2px; align-items: center; overflow-x: auto; padding-top: 8px; padding-bottom: 8px; }
-.tabs a { white-space: nowrap; text-decoration: none; color: var(--ink); font-weight: 600; font-size: 14px; padding: 7px 12px; border-radius: 999px; }
+.tabs a { white-space: nowrap; text-decoration: none; color: var(--ink); font-weight: 700; font-size: 14px; padding: 7px 12px; border-radius: 999px; }
 .tabs a:hover { background: var(--accent-soft); }
 .btn-edit { margin-left: auto; position: sticky; right: 0; }
 
@@ -267,7 +267,7 @@ details.mini > summary { cursor: pointer; font-size: 13px; color: var(--muted); 
 .sources li { margin: 4px 0; font-size: 14px; }
 
 /* ---------- editing ---------- */
-.btn { font: 600 13.5px var(--sans); border: 1px solid var(--line); background: var(--card); color: var(--ink); border-radius: 999px; padding: 7px 14px; cursor: pointer; text-decoration: none; display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; }
+.btn { font: 700 13.5px var(--sans); border: 1px solid var(--line); background: var(--card); color: var(--ink); border-radius: 999px; padding: 7px 14px; cursor: pointer; text-decoration: none; display: inline-flex; align-items: center; gap: 6px; white-space: nowrap; }
 .btn:hover { border-color: var(--accent); }
 .btn.icon { padding: 7px 11px; }
 .btn-play { background: var(--accent); border-color: var(--accent); color: #fff; min-width: 100px; justify-content: center; }
