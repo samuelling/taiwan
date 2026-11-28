@@ -1,0 +1,560 @@
+{
+  "meta": {
+    "title": "Taiwan family trip, summer 2027",
+    "prepared": "2026-11-27",
+    "status": "Draft plan. Nothing is booked. Flight prices are Google Flights estimates from a Nov 27, 2026 search and will change.",
+    "currency": "USD",
+    "note_for_builder": "Every item carries a status. Show estimates and unconfirmed items differently from confirmed ones. Do not present estimates as quotes.",
+    "updated": "2026-11-27"
+  },
+  "travelers": {
+    "count": 5,
+    "adults": 2,
+    "children": 3,
+    "notes": "Youngest child is 6. Searches so far priced all 5 as adults; child fares may differ slightly.",
+    "home_airport": "BOS"
+  },
+  "constraints": [
+    "Kids finish school that week, so departure no earlier than Friday night Jun 25, 2027",
+    "Preferred evening departure between 4 PM and 11 PM. The chosen Cathay flight leaves at 1:45 AM (late Friday night): accepted trade-off for the shortest route",
+    "Flight budget roughly $10,000 total for 5",
+    "All 5 seated together (one booking; choose seats at booking)",
+    "At least 3 full days in Taipei at the start for mother-in-law's 80th birthday",
+    "Not staying with family; need hotels throughout",
+    "Home Saturday Jul 10 so Sunday is free to recover before work and camp",
+    "Leisurely pace: fewer, longer home bases; less touring"
+  ],
+  "summary": {
+    "depart": "2027-06-25",
+    "depart_note": "Leave home Friday night; flight departs 1:45 AM Saturday Jun 26",
+    "return": "2027-07-10",
+    "total_days": 16,
+    "nights": {
+      "taiwan": 13,
+      "in_flight": 2
+    },
+    "hotel_bases": 5,
+    "flight_estimate_total_usd": 8986,
+    "flight_estimate_status": "estimate",
+    "flight_estimate_note": "Cathay Pacific round trip via Hong Kong, priced on Google Flights Nov 27, 2026 for 5 adults: $8,986 booking direct with Cathay (third-party sites showed as low as $8,555; booking direct is simpler for changes with 5 people). Google rated the price 'typical'; similar trips usually run $8,000-17,500. Google listed 1 carry-on and the 1st checked bag free per passenger. Not booked; prices will move.",
+    "fare_options": [
+      {
+        "fare": "Cathay Economy, booked direct",
+        "total_usd": 8986,
+        "bags": "1 carry-on + 1st checked bag free (per Google Flights)",
+        "refund": "Check fare rules at booking",
+        "changes": "Check fare rules at booking"
+      }
+    ],
+    "flight_budget_usd": 10000,
+    "flight_paid_usd": null
+  },
+  "flights": [
+    {
+      "leg": 1,
+      "airline": "Cathay Pacific",
+      "from": "BOS",
+      "to": "HKG",
+      "depart_local": "2027-06-26T01:45",
+      "arrive_local": "2027-06-27T05:05",
+      "duration": "~15h20",
+      "stops": 0,
+      "status": "estimate",
+      "note": "Nonstop. Arrival time approximate (derived from the 20h05 total and 3h connection)"
+    },
+    {
+      "leg": 2,
+      "airline": "Cathay Pacific",
+      "from": "HKG",
+      "to": "TPE",
+      "depart_local": "2027-06-27T08:05",
+      "arrive_local": "2027-06-27T09:50",
+      "duration": "~1h45",
+      "stops": 0,
+      "status": "estimate",
+      "note": "About 3 hours to connect in Hong Kong; departure time approximate"
+    },
+    {
+      "leg": 3,
+      "airline": "Cathay Pacific",
+      "from": "TPE",
+      "to": "HKG",
+      "depart_local": "2027-07-10T12:00",
+      "arrive_local": "2027-07-10T13:55",
+      "duration": "~1h55",
+      "stops": 0,
+      "status": "estimate",
+      "note": "Arrival time approximate"
+    },
+    {
+      "leg": 4,
+      "airline": "Cathay Pacific",
+      "from": "HKG",
+      "to": "BOS",
+      "depart_local": "2027-07-10T19:00",
+      "arrive_local": "2027-07-10T23:05",
+      "duration": "~16h05",
+      "stops": 0,
+      "status": "estimate",
+      "note": "About 5 hours to connect in Hong Kong; departure time approximate. Lands Saturday night; Sunday free"
+    }
+  ],
+  "days": [
+    {
+      "date": "2027-06-25",
+      "dow": "Fri",
+      "region": "transit",
+      "place": "Boston",
+      "overnight": "In flight",
+      "plan": [
+        "Head to Logan in the late evening",
+        "Cathay nonstop to Hong Kong boards around 1 AM, departs 1:45 AM Saturday"
+      ]
+    },
+    {
+      "date": "2027-06-26",
+      "dow": "Sat",
+      "region": "transit",
+      "place": "Over the Pacific",
+      "overnight": "In flight",
+      "plan": [
+        "In the air; crossing the date line skips Saturday"
+      ]
+    },
+    {
+      "date": "2027-06-27",
+      "dow": "Sun",
+      "region": "taipei",
+      "place": "Taipei",
+      "overnight": "Taipei",
+      "plan": [
+        "Land Hong Kong about 5 AM, connect (about 3 hours)",
+        "Land TPE 9:50 AM",
+        "Check in, nap, easy dinner"
+      ]
+    },
+    {
+      "date": "2027-06-28",
+      "dow": "Mon",
+      "region": "taipei",
+      "place": "Taipei",
+      "overnight": "Taipei",
+      "plan": [
+        "Jet-lag day",
+        "Birthday time with family",
+        "National Palace Museum"
+      ]
+    },
+    {
+      "date": "2027-06-29",
+      "dow": "Tue",
+      "region": "taipei",
+      "place": "Taipei",
+      "overnight": "Taipei",
+      "plan": [
+        "Suggested main 80th birthday celebration"
+      ]
+    },
+    {
+      "date": "2027-06-30",
+      "dow": "Wed",
+      "region": "taipei",
+      "place": "Taipei",
+      "overnight": "Taipei",
+      "plan": [
+        "Art museums",
+        "Gardens (Lin Family Mansion and Garden)",
+        "Tea houses at Maokong or Pinglin"
+      ]
+    },
+    {
+      "date": "2027-07-01",
+      "dow": "Thu",
+      "region": "south",
+      "place": "Kaohsiung",
+      "overnight": "Kaohsiung",
+      "plan": [
+        "High-speed rail Taipei to Zuoying, about 90 min",
+        "Pier-2 Art Center",
+        "Night market"
+      ]
+    },
+    {
+      "date": "2027-07-02",
+      "dow": "Fri",
+      "region": "south",
+      "place": "Kaohsiung",
+      "overnight": "Kaohsiung",
+      "plan": [
+        "One thing in the morning: Weiwuying or the Kaohsiung Museum of Fine Arts",
+        "Slow afternoon; Lotus Pond at sunset",
+        "Check Weiwuying evening programming"
+      ]
+    },
+    {
+      "date": "2027-07-03",
+      "dow": "Sat",
+      "region": "south",
+      "place": "Kenting",
+      "overnight": "Kenting",
+      "plan": [
+        "Pick up 7-seat rental car in Kaohsiung",
+        "Drive to Kenting, about 2 hours",
+        "Beach"
+      ]
+    },
+    {
+      "date": "2027-07-04",
+      "dow": "Sun",
+      "region": "south",
+      "place": "Kenting",
+      "overnight": "Kenting",
+      "plan": [
+        "Beach morning",
+        "Guided night tide-pool walk at Houbihu (meet about 7:30-8:00 PM)"
+      ]
+    },
+    {
+      "date": "2027-07-05",
+      "dow": "Mon",
+      "region": "south",
+      "place": "Kenting",
+      "overnight": "Kenting",
+      "plan": [
+        "Free day",
+        "Low-tide pools (check tide tables)"
+      ]
+    },
+    {
+      "date": "2027-07-06",
+      "dow": "Tue",
+      "region": "east",
+      "place": "Dulan",
+      "overnight": "Dulan",
+      "plan": [
+        "Kenting to Dulan, about 2h15 driving via the South Link Highway",
+        "Jinlun Bridge viewpoint",
+        "Lunch at Taitung Railway Art Village (about 20 min from Dulan)",
+        "Evening around Dulan Sugar Factory and Dulan Beach"
+      ]
+    },
+    {
+      "date": "2027-07-07",
+      "dow": "Wed",
+      "region": "east",
+      "place": "Dulan (valley day trip)",
+      "overnight": "Dulan",
+      "plan": [
+        "Day loop inland: Luye tea plateau",
+        "Chishang Brown Boulevard rice fields (about 1h15 each way from Dulan)",
+        "Back to Dulan for dinner"
+      ]
+    },
+    {
+      "date": "2027-07-08",
+      "dow": "Thu",
+      "region": "east",
+      "place": "Dulan",
+      "overnight": "Dulan",
+      "plan": [
+        "Free day: beach, cafes, art spaces",
+        "Optional drive up the coast to the Sanxiantai footbridge (about 1 hour each way)"
+      ]
+    },
+    {
+      "date": "2027-07-09",
+      "dow": "Fri",
+      "region": "taipei",
+      "place": "Taipei",
+      "overnight": "Taipei",
+      "plan": [
+        "Drop car in Taitung",
+        "Train to Taipei (fastest about 3.5 hours) or short flight Taitung to Songshan",
+        "Last dinner with family"
+      ]
+    },
+    {
+      "date": "2027-07-10",
+      "dow": "Sat",
+      "region": "transit",
+      "place": "Taipei → Boston",
+      "overnight": "Home",
+      "plan": [
+        "Depart TPE 12:00 PM",
+        "About 5 hours to connect in Hong Kong",
+        "Land BOS 11:05 PM"
+      ]
+    }
+  ],
+  "stays": [
+    {
+      "place": "Taipei",
+      "check_in": "2027-06-27",
+      "check_out": "2027-07-01",
+      "nights": 4,
+      "status": "to book",
+      "notes": "Two rooms or a family suite. Ask for early check-in (land 9:50 AM)"
+    },
+    {
+      "place": "Kaohsiung",
+      "check_in": "2027-07-01",
+      "check_out": "2027-07-03",
+      "nights": 2,
+      "status": "to book",
+      "notes": "A pool helps on hot afternoons"
+    },
+    {
+      "place": "Kenting",
+      "check_in": "2027-07-03",
+      "check_out": "2027-07-06",
+      "nights": 3,
+      "status": "to book",
+      "notes": "Near Houbihu makes the night tide-pool walk easy"
+    },
+    {
+      "place": "Dulan",
+      "check_in": "2027-07-06",
+      "check_out": "2027-07-09",
+      "nights": 3,
+      "status": "to book",
+      "notes": "Base for the east coast and the inland valley. Mostly guesthouses; confirm space for 5."
+    },
+    {
+      "place": "Taipei",
+      "check_in": "2027-07-09",
+      "check_out": "2027-07-10",
+      "nights": 1,
+      "status": "to book",
+      "notes": "Easy airport-train ride to TPE"
+    }
+  ],
+  "ground_transport": [
+    {
+      "date": "2027-07-01",
+      "mode": "High-speed rail",
+      "from": "Taipei",
+      "to": "Zuoying (Kaohsiung)",
+      "duration": "about 90 min",
+      "status": "to book"
+    },
+    {
+      "date": "2027-07-03",
+      "mode": "Rental car",
+      "from": "Kaohsiung",
+      "to": "Taitung (one-way drop)",
+      "duration": "6 days (Jul 3-9)",
+      "status": "to book",
+      "notes": "7-seater or SUV. Confirm one-way fee. Each driver needs an International Driving Permit (AAA) plus US license."
+    },
+    {
+      "date": "2027-07-09",
+      "mode": "Train (or flight)",
+      "from": "Taitung",
+      "to": "Taipei",
+      "duration": "fastest train about 3.5 hours; flight about 1 hour to Songshan",
+      "status": "to book"
+    }
+  ],
+  "budget": [
+    {
+      "item": "Flights, 5 travelers",
+      "low": 8555,
+      "high": 8986,
+      "status": "estimate",
+      "notes": "$8,986 booking direct with Cathay; $8,555 lowest third-party (Nov 27, 2026, 5 adults). Child fares may differ."
+    },
+    {
+      "item": "Taiwan hotels, 13 nights",
+      "low": null,
+      "high": null,
+      "status": "unknown"
+    },
+    {
+      "item": "Rental car, 6 days one-way",
+      "low": null,
+      "high": null,
+      "status": "unknown"
+    },
+    {
+      "item": "High-speed rail and Taitung-Taipei train",
+      "low": null,
+      "high": null,
+      "status": "unknown"
+    }
+  ],
+  "weather_july_averages": [
+    {
+      "place": "Taipei",
+      "high_f": 92,
+      "low_f": 80,
+      "rain": "Afternoon thunderstorms common"
+    },
+    {
+      "place": "Kaohsiung",
+      "high_f": 90,
+      "low_f": 80,
+      "rain": "About 14 in, about 16 rainy days"
+    },
+    {
+      "place": "Kenting",
+      "high_f": null,
+      "low_f": null,
+      "rain": "Wet season; likely similar to Kaohsiung (not verified)"
+    },
+    {
+      "place": "Taitung (near Dulan)",
+      "high_f": 89,
+      "low_f": 79,
+      "rain": "About 13 in, about 16 rainy days"
+    }
+  ],
+  "open_items": [
+    {
+      "task": "Book the Cathay round trip on cathaypacific.com; check fare rules (changes, refunds, seat selection)",
+      "when": "Now",
+      "status": "open"
+    },
+    {
+      "task": "Seat all 5 together at booking",
+      "when": "At booking",
+      "status": "open"
+    },
+    {
+      "task": "Book Taipei hotel, 4 + 1 nights; ask for early check-in Jun 27",
+      "when": "Winter",
+      "status": "open"
+    },
+    {
+      "task": "Book Kaohsiung (2), Kenting (3) and Dulan (3) stays",
+      "when": "Winter/spring",
+      "status": "open"
+    },
+    {
+      "task": "Reserve 7-seat one-way rental car Kaohsiung to Taitung",
+      "when": "Spring",
+      "status": "open"
+    },
+    {
+      "task": "Get International Driving Permits from AAA",
+      "when": "Spring",
+      "status": "open"
+    },
+    {
+      "task": "Book Houbihu night tide-pool walk; check tide tables",
+      "when": "Spring",
+      "status": "open"
+    },
+    {
+      "task": "Check Weiwuying programming for Jul 1-2",
+      "when": "Spring",
+      "status": "open"
+    },
+    {
+      "task": "Book Jul 9 train (or flight) Taitung to Taipei",
+      "when": "When tickets open",
+      "status": "open"
+    },
+    {
+      "task": "Buy travel insurance; enroll in State Department STEP",
+      "when": "After booking",
+      "status": "open"
+    },
+    {
+      "task": "Watch for Cathay schedule changes to the 1:45 AM departure",
+      "when": "Until departure",
+      "status": "open"
+    }
+  ],
+  "risks": [
+    {
+      "risk": "Typhoon season",
+      "detail": "July-September; August is the peak. East coast and Kenting most exposed. Three-night bases give slack: skip a day trip and stay put if a storm comes."
+    },
+    {
+      "risk": "Heat and afternoon rain",
+      "detail": "Hot and humid everywhere in Taiwan. Plan outdoor time for mornings and evenings."
+    },
+    {
+      "risk": "Late first night",
+      "detail": "Boarding around 1 AM after a full Friday. Plan a quiet evening, eat before the airport, and expect the kids to sleep most of the 15-hour flight."
+    },
+    {
+      "risk": "Late arrival home",
+      "detail": "Lands BOS 11:05 PM Saturday; Sunday is for recovery."
+    }
+  ],
+  "sources": [
+    {
+      "title": "Google Flights search, BOS-TPE round trip Jun 26-Jul 10, 2027, 5 adults (Nov 27, 2026)",
+      "url": null
+    },
+    {
+      "title": "Cathay Pacific CX811 Boston-Hong Kong schedule (Trip.com)",
+      "url": "https://ae.trip.com/flights/status-cx811"
+    },
+    {
+      "title": "Focus Taiwan: Taipei-Taitung train time cut to 3.5 hours",
+      "url": "https://focustaiwan.tw/society/201406280007"
+    },
+    {
+      "title": "Taiwan Central Weather Administration: typhoon frequency by month",
+      "url": "https://www.cwa.gov.tw/V8/E/K/Encyclopedia/typhoon/typhoon-14.txt"
+    },
+    {
+      "title": "Kenting National Park intertidal zone",
+      "url": "https://www.taiwan.nps.gov.tw/home/en-us/ThemedArticles/31618.html"
+    },
+    {
+      "title": "Houbihu night intertidal tour",
+      "url": "https://www.kkday.com/en/product/6362"
+    },
+    {
+      "title": "Taiwan east coast road trip guide",
+      "url": "https://www.taipeitourism.org/taiwan-east-coast-road-trip/"
+    },
+    {
+      "title": "Rail travel in Taiwan (Wikivoyage)",
+      "url": "https://en.wikivoyage.org/wiki/Rail_travel_in_Taiwan"
+    },
+    {
+      "title": "Renting a car and driving in Taiwan",
+      "url": "https://www.taiwanobsessed.com/renting-car-driving-taiwan/"
+    },
+    {
+      "title": "Taipei July weather (WeatherSpark)",
+      "url": "https://weatherspark.com/m/137170/7/Average-Weather-in-July-in-Taipei-Taiwan"
+    },
+    {
+      "title": "Taiwan July weather (Weather Atlas)",
+      "url": "https://www.weather-atlas.com/en/taiwan-weather-july"
+    },
+    {
+      "title": "Istanbul July weather (WeatherSpark)",
+      "url": "https://weatherspark.com/m/95434/7/Average-Weather-in-July-in-%C4%B0stanbul-Turkey"
+    },
+    {
+      "title": "Where to stay in Istanbul with family",
+      "url": "https://istanbul.com/blog/family-fun/where-to-stay-in-istanbul-for-families"
+    }
+  ],
+  "journeys": [
+    {
+      "label": "BOS→TPE",
+      "duration": "via HKG, 20h05",
+      "start_day": "2027-06-25",
+      "end_day": "2027-06-27"
+    },
+    {
+      "label": "TPE→BOS",
+      "duration": "via HKG, 23h05",
+      "start_day": "2027-07-10",
+      "end_day": "2027-07-10"
+    }
+  ],
+  "alternatives_considered": [
+    {
+      "option": "Turkish Airlines via Istanbul",
+      "detail": "11.5-hour Istanbul layover out, 2 nights in Istanbul back; evening departure; $8,220 for 5 (Ecofly). Dropped for a shorter route and 2 more nights in Taiwan."
+    }
+  ]
+}

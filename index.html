@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Taiwan 2027 · family trip</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏮</text></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="masthead">
+  <div class="wrap">
+    <p class="eyebrow">Ling family · summer 2027</p>
+    <h1 id="title">Taiwan family trip</h1>
+    <div id="status-banner" class="banner"></div>
+  </div>
+</header>
+
+<nav class="tabs" aria-label="Sections">
+  <div class="wrap tabs-inner">
+    <a href="#glance">At a glance</a>
+    <a href="#timeline">Timeline</a>
+    <a href="#days">Day by day</a>
+    <a href="#bookings">Bookings</a>
+    <a href="#checklist">Checklist</a>
+    <a href="#weather">Weather &amp; risks</a>
+    <a href="#sources">Sources</a>
+    <button id="edit-toggle" class="btn btn-edit" type="button" aria-pressed="false">Edit</button>
+  </div>
+</nav>
+
+<main class="wrap">
+  <div id="stale-warning" class="warn" hidden></div>
+  <section id="glance"></section>
+  <section id="timeline"></section>
+  <section id="days"></section>
+  <section id="bookings"></section>
+  <section id="checklist"></section>
+  <section id="weather"></section>
+  <section id="sources"></section>
+  <noscript><p>This dashboard needs JavaScript. The raw plan is in <a href="data/trip.json">data/trip.json</a>.</p></noscript>
+</main>
+
+<footer class="wrap foot">
+  <p>All data lives in <a href="data/trip.json">data/trip.json</a>; this page only lays it out.
+  <span id="updated"></span></p>
+</footer>
+
+<div id="savebar" class="savebar" hidden>
+  <div class="wrap savebar-inner">
+    <div class="savebar-text">
+      <strong id="change-count">Unsaved changes</strong>
+      <span>These live only in this browser until you save them to GitHub:
+      <b>Copy</b>, then <b>Open GitHub editor</b>, select all, paste, and <b>Commit changes</b>. The site updates in about a minute.</span>
+    </div>
+    <div class="savebar-actions">
+      <button class="btn btn-primary" id="copy-json" type="button">Copy data.json</button>
+      <a class="btn" id="open-editor" target="_blank" rel="noopener">Open GitHub editor ↗</a>
+      <button class="btn" id="download-json" type="button">Download</button>
+      <button class="btn btn-ghost" id="discard" type="button">Discard</button>
+    </div>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
