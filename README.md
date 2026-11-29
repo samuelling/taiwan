@@ -2,7 +2,7 @@
 
 Live site: **https://linglab.org/taiwan/**
 
-A family trip dashboard for Jun 25 – Jul 10, 2027 (Boston → Hong Kong → Taiwan, 13 nights, 5 home bases).
+A family trip dashboard for Jun 26 – Jul 10, 2027 (Boston → Hong Kong → Taiwan, 12 nights, 5 home bases).
 
 ## How it's built
 
@@ -35,7 +35,7 @@ Each stay's `lodging_options` show as cards in **Where to stay**, sorted booked 
 
 ## Data rules
 
-- Nothing is booked until its `status` is `"booked"`. Flight prices are Google Flights estimates from Nov 27, 2026, not quotes.
+- Nothing is booked until its `status` is `"booked"`. Flight and lodging prices are estimates from Nov 29, 2026 searches, not quotes.
 - `null` means unknown and shows as "unknown". Don't fill it with guesses.
 - Flight times are local to each airport.
 - Optional fields the dashboard adds when you fill them in: `confirmation`, `cost_usd`, `hotel` (on stays and ground transport), `confirmation` on each flight leg, and `summary.flight_paid_usd` for the actual flight total.

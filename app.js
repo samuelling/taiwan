@@ -360,7 +360,7 @@ function renderStay() {
       ${o.url ? `<a class="btn lc-go" href="${esc(o.url)}" target="_blank" rel="noopener">Open on ${esc(o.platform || 'site')} ↗</a>` : ''}
     </article>`).join('');
   $('#stay').innerHTML = `
-    <div class="sec-head"><div><h2>Where to stay</h2><p>Shortlist per base. Prices are estimates from Nov 27, 2026 searches, not quotes. ⭐ = current favorite.</p></div>
+    <div class="sec-head"><div><h2>Where to stay</h2><p>Shortlist per base. Prices are estimates from ${fmtDate(data.meta.prepared, false)}, ${data.meta.prepared.slice(0, 4)} searches, not quotes. ⭐ = current favorite.</p></div>
       <div class="filters">${stays.map((s, i) => { const pk = pickOf(s); return `<button class="filt ${i === stayIdx ? 'on' : ''}" data-stay="${i}" type="button">${esc(s.place)} · ${s.nights}n${pk ? (pk.status === 'booked' ? ' ✅' : ' ⭐') : ''}</button>`; }).join('')}</div></div>
     <div class="stay-head card">
       ${p.photo ? `<img src="${esc(p.photo)}" alt="">` : ''}

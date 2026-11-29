@@ -1,11 +1,11 @@
 {
   "meta": {
     "title": "Taiwan family trip, summer 2027",
-    "prepared": "2026-11-27",
-    "status": "Draft plan. Nothing is booked. Flight and lodging prices are estimates from Nov 27, 2026 searches (Google Flights, Booking.com, Airbnb) and will change.",
+    "prepared": "2026-11-29",
+    "status": "Draft plan. Nothing is booked. Flight and lodging prices are estimates from Nov 29, 2026 searches (Google Flights, Booking.com, Airbnb) and will change.",
     "currency": "USD",
     "note_for_builder": "Every item carries a status. Show estimates and unconfirmed items differently from confirmed ones. Do not present estimates as quotes.",
-    "updated": "2026-11-27",
+    "updated": "2026-11-29",
     "note_on_photos": "Photos are from Wikimedia Commons (each links to its file page for credit and license). Video buttons open a YouTube search. Map routes are drawn approximately."
   },
   "travelers": {
@@ -21,8 +21,8 @@
     ]
   },
   "constraints": [
-    "Kids finish school that week, so departure no earlier than Friday night Jun 25, 2027",
-    "Preferred evening departure between 4 PM and 11 PM. The chosen Cathay flight leaves at 1:45 AM (late Friday night): accepted trade-off for the shortest route",
+    "Departing Saturday night Jun 26, 2027 (flight leaves 1:45 AM Sunday Jun 27)",
+    "Preferred evening departure between 4 PM and 11 PM. The chosen Cathay flight leaves at 1:45 AM (late Saturday night): accepted trade-off for the shortest route",
     "Flight budget roughly $10,000 total for 5",
     "All 5 seated together (one booking; choose seats at booking)",
     "At least 3 full days in Taipei at the start for mother-in-law's 80th birthday",
@@ -33,22 +33,22 @@
     "Budget for lodging: up to about $450 a night for hotels; around $300 a night preferred"
   ],
   "summary": {
-    "depart": "2027-06-25",
-    "depart_note": "Leave home Friday night; flight departs 1:45 AM Saturday Jun 26",
+    "depart": "2027-06-26",
+    "depart_note": "Leave home Saturday night; flight departs 1:45 AM Sunday Jun 27",
     "return": "2027-07-10",
-    "total_days": 16,
+    "total_days": 15,
     "nights": {
-      "taiwan": 13,
+      "taiwan": 12,
       "in_flight": 2
     },
     "hotel_bases": 5,
-    "flight_estimate_total_usd": 8986,
+    "flight_estimate_total_usd": 8422,
     "flight_estimate_status": "estimate",
-    "flight_estimate_note": "Cathay Pacific round trip via Hong Kong, priced on Google Flights Nov 27, 2026 for 5 adults: $8,986 booking direct with Cathay (third-party sites showed as low as $8,555; booking direct is simpler for changes with 5 people). Google rated the price 'typical'; similar trips usually run $8,000-17,500. Google listed 1 carry-on and the 1st checked bag free per passenger. Not booked; prices will move.",
+    "flight_estimate_note": "Cathay Pacific round trip via Hong Kong, priced on Google Flights Nov 29, 2026 for 5 adults: $8,422 booking direct with Cathay (third-party sites as low as $8,119). Google rated the price 'typical'; similar trips usually run $8,000-17,500. 1 carry-on and the 1st checked bag free per passenger. The 12- and 15-year-olds pay adult fares; the 6-year-old may pay slightly less. Not booked; prices will move.",
     "fare_options": [
       {
         "fare": "Cathay Economy, booked direct",
-        "total_usd": 8986,
+        "total_usd": 8422,
         "bags": "1 carry-on + 1st checked bag free (per Google Flights)",
         "refund": "Check fare rules at booking",
         "changes": "Check fare rules at booking"
@@ -67,32 +67,32 @@
       "airline": "Cathay Pacific",
       "from": "BOS",
       "to": "HKG",
-      "depart_local": "2027-06-26T01:45",
-      "arrive_local": "2027-06-27T05:05",
-      "duration": "~15h20",
+      "depart_local": "2027-06-27T01:45",
+      "arrive_local": "2027-06-28T05:00",
+      "duration": "~15h15",
       "stops": 0,
       "status": "estimate",
-      "note": "Nonstop. Arrival time approximate (derived from the 20h05 total and 3h connection)"
+      "note": "Nonstop. Arrival time approximate (derived from the 19h10 total and 2h10 connection)"
     },
     {
       "leg": 2,
       "airline": "Cathay Pacific",
       "from": "HKG",
       "to": "TPE",
-      "depart_local": "2027-06-27T08:05",
-      "arrive_local": "2027-06-27T09:50",
+      "depart_local": "2027-06-28T07:10",
+      "arrive_local": "2027-06-28T08:55",
       "duration": "~1h45",
       "stops": 0,
       "status": "estimate",
-      "note": "About 3 hours to connect in Hong Kong; departure time approximate"
+      "note": "About 2h10 to connect in Hong Kong (same ticket); departure time approximate"
     },
     {
       "leg": 3,
       "airline": "Cathay Pacific",
       "from": "TPE",
       "to": "HKG",
-      "depart_local": "2027-07-10T12:00",
-      "arrive_local": "2027-07-10T13:55",
+      "depart_local": "2027-07-10T10:50",
+      "arrive_local": "2027-07-10T12:45",
       "duration": "~1h55",
       "stops": 0,
       "status": "estimate",
@@ -103,72 +103,43 @@
       "airline": "Cathay Pacific",
       "from": "HKG",
       "to": "BOS",
-      "depart_local": "2027-07-10T19:00",
+      "depart_local": "2027-07-10T18:55",
       "arrive_local": "2027-07-10T23:05",
-      "duration": "~16h05",
+      "duration": "~16h10",
       "stops": 0,
       "status": "estimate",
-      "note": "About 5 hours to connect in Hong Kong; departure time approximate. Lands Saturday night; Sunday free"
+      "note": "About 6h10 to connect in Hong Kong; departure time approximate. Lands Saturday night; Sunday free"
     }
   ],
   "days": [
     {
-      "date": "2027-06-25",
-      "dow": "Fri",
+      "date": "2027-06-26",
+      "dow": "Sat",
       "region": "transit",
       "place": "Boston",
       "overnight": "In flight",
       "plan": [
         "Head to Logan in the late evening",
-        "Cathay nonstop to Hong Kong boards around 1 AM, departs 1:45 AM Saturday"
+        "Cathay nonstop to Hong Kong boards around 1 AM, departs 1:45 AM Sunday"
       ],
       "places": [],
       "travel": []
     },
     {
-      "date": "2027-06-26",
-      "dow": "Sat",
+      "date": "2027-06-27",
+      "dow": "Sun",
       "region": "transit",
       "place": "Over the Pacific",
       "overnight": "In flight",
       "plan": [
-        "In the air; crossing the date line skips Saturday"
+        "In the air; crossing the date line skips Sunday"
       ],
       "places": [],
       "travel": [
         {
           "mode": "flight",
-          "hours": 15.3,
+          "hours": 15.25,
           "label": "BOS → HKG"
-        }
-      ]
-    },
-    {
-      "date": "2027-06-27",
-      "dow": "Sun",
-      "region": "taipei",
-      "place": "Taipei",
-      "overnight": "Taipei",
-      "plan": [
-        "Land Hong Kong about 5 AM, connect (about 3 hours)",
-        "Land TPE 9:50 AM",
-        "Check in, nap, easy dinner"
-      ],
-      "places": [
-        "taipei",
-        "tpe",
-        "hkg"
-      ],
-      "travel": [
-        {
-          "mode": "layover",
-          "hours": 3,
-          "label": "Hong Kong connection"
-        },
-        {
-          "mode": "flight",
-          "hours": 1.75,
-          "label": "HKG → TPE"
         }
       ]
     },
@@ -179,8 +150,37 @@
       "place": "Taipei",
       "overnight": "Taipei",
       "plan": [
+        "Land Hong Kong about 5 AM, connect (about 2 hours)",
+        "Land TPE 8:55 AM",
+        "Check in, nap, easy dinner"
+      ],
+      "places": [
+        "taipei",
+        "tpe",
+        "hkg"
+      ],
+      "travel": [
+        {
+          "mode": "layover",
+          "hours": 2.17,
+          "label": "Hong Kong connection"
+        },
+        {
+          "mode": "flight",
+          "hours": 1.75,
+          "label": "HKG → TPE"
+        }
+      ]
+    },
+    {
+      "date": "2027-06-29",
+      "dow": "Tue",
+      "region": "taipei",
+      "place": "Taipei",
+      "overnight": "Taipei",
+      "plan": [
         "Jet-lag day",
-        "Birthday time with family",
+        "Family time",
         "National Palace Museum"
       ],
       "places": [
@@ -190,8 +190,8 @@
       "travel": []
     },
     {
-      "date": "2027-06-29",
-      "dow": "Tue",
+      "date": "2027-06-30",
+      "dow": "Wed",
       "region": "taipei",
       "place": "Taipei",
       "overnight": "Taipei",
@@ -204,8 +204,8 @@
       "travel": []
     },
     {
-      "date": "2027-06-30",
-      "dow": "Wed",
+      "date": "2027-07-01",
+      "dow": "Thu",
       "region": "taipei",
       "place": "Taipei",
       "overnight": "Taipei",
@@ -227,8 +227,8 @@
       ]
     },
     {
-      "date": "2027-07-01",
-      "dow": "Thu",
+      "date": "2027-07-02",
+      "dow": "Fri",
       "region": "south",
       "place": "Kaohsiung",
       "overnight": "Kaohsiung",
@@ -251,8 +251,8 @@
       ]
     },
     {
-      "date": "2027-07-02",
-      "dow": "Fri",
+      "date": "2027-07-03",
+      "dow": "Sat",
       "region": "south",
       "place": "Kaohsiung",
       "overnight": "Kaohsiung",
@@ -269,15 +269,15 @@
       "travel": []
     },
     {
-      "date": "2027-07-03",
-      "dow": "Sat",
+      "date": "2027-07-04",
+      "dow": "Sun",
       "region": "south",
       "place": "Kenting",
       "overnight": "Kenting",
       "plan": [
         "Pick up 7-seat rental car in Kaohsiung",
         "Drive to Kenting, about 2 hours",
-        "Beach"
+        "Beach afternoon"
       ],
       "places": [
         "kenting"
@@ -291,34 +291,18 @@
       ]
     },
     {
-      "date": "2027-07-04",
-      "dow": "Sun",
-      "region": "south",
-      "place": "Kenting",
-      "overnight": "Kenting",
-      "plan": [
-        "Beach morning",
-        "Guided night tide-pool walk at Houbihu (meet about 7:30-8:00 PM)"
-      ],
-      "places": [
-        "houbihu",
-        "kenting"
-      ],
-      "travel": []
-    },
-    {
       "date": "2027-07-05",
       "dow": "Mon",
       "region": "south",
       "place": "Kenting",
       "overnight": "Kenting",
       "plan": [
-        "Free day",
-        "Low-tide pools (check tide tables)"
+        "Beach and low-tide pools (check tide tables)",
+        "Guided night tide-pool walk at Houbihu (meet about 7:30-8:00 PM)"
       ],
       "places": [
-        "kenting",
-        "houbihu"
+        "houbihu",
+        "kenting"
       ],
       "travel": []
     },
@@ -439,8 +423,8 @@
       "place": "Taipei → Boston",
       "overnight": "Home",
       "plan": [
-        "Depart TPE 12:00 PM",
-        "About 5 hours to connect in Hong Kong",
+        "Depart TPE 10:50 AM",
+        "About 6 hours to connect in Hong Kong",
         "Land BOS 11:05 PM"
       ],
       "places": [
@@ -456,12 +440,12 @@
         },
         {
           "mode": "layover",
-          "hours": 5,
+          "hours": 6.17,
           "label": "Hong Kong connection"
         },
         {
           "mode": "flight",
-          "hours": 16.1,
+          "hours": 16.17,
           "label": "HKG → BOS"
         }
       ]
@@ -470,27 +454,27 @@
   "stays": [
     {
       "place": "Taipei",
-      "check_in": "2027-06-27",
-      "check_out": "2027-07-01",
+      "check_in": "2027-06-28",
+      "check_out": "2027-07-02",
       "nights": 4,
       "status": "to book",
-      "notes": "Preferred: Shangri-La family room + extra bed. Ask for early check-in (land 9:50 AM).",
+      "notes": "Preferred: Shangri-La family room + extra bed. Ask for early check-in (land 8:55 AM).",
       "lodging_options": [
         {
           "name": "Shangri-La Far Eastern, Taipei",
-          "url": "https://www.booking.com/hotel/tw/shangri-la-s-far-eastern-plaza-taipei.html?checkin=2027-06-27&checkout=2027-07-01&group_adults=2&group_children=3&age=6&age=12&age=15&no_rooms=1&selected_currency=USD",
+          "url": "https://www.booking.com/hotel/tw/shangri-la-s-far-eastern-plaza-taipei.html?checkin=2027-06-28&checkout=2027-07-02&group_adults=2&group_children=3&age=6&age=12&age=15&no_rooms=1&selected_currency=USD",
           "platform": "Booking.com",
-          "price_total_usd": 1432,
+          "price_total_usd": 1439,
           "price_nights": 4,
           "rating": "8.9",
           "beds": "Grand Deluxe Family Room (sleeps 4) + extra bed",
           "pool": true,
           "status": "favorite",
-          "notes": "About $423/night including extra bed (TWD 2,079/night, paid at hotel). Rooftop pool, Taipei 101 views. Confirm the family room can take a 5th bed."
+          "notes": "About $425/night including extra bed (TWD 2,079/night, paid at hotel). Rooftop pool, Taipei 101 views. Confirm the family room can take a 5th bed."
         },
         {
           "name": "Sotetsu Grand Fresa Taipei Ximen",
-          "url": "https://www.booking.com/hotel/tw/xiang-tie-fan-dian-tai-bei-xi-men-zhong-zheng-qu.html?checkin=2027-06-27&checkout=2027-07-01&group_adults=2&group_children=3&age=6&age=12&age=15&no_rooms=1&selected_currency=USD",
+          "url": "https://www.booking.com/hotel/tw/xiang-tie-fan-dian-tai-bei-xi-men-zhong-zheng-qu.html?checkin=2027-06-28&checkout=2027-07-02&group_adults=2&group_children=3&age=6&age=12&age=15&no_rooms=1&selected_currency=USD",
           "platform": "Booking.com",
           "price_total_usd": 1274,
           "price_nights": 4,
@@ -502,32 +486,32 @@
         },
         {
           "name": "Hotel Metropolitan Premier Taipei",
-          "url": "https://www.booking.com/hotel/tw/jr-dong-ri-ben-da-fan-dian-tai-bei.html?checkin=2027-06-27&checkout=2027-07-01&group_adults=2&group_children=3&age=6&age=12&age=15&no_rooms=1&selected_currency=USD",
+          "url": "https://www.booking.com/hotel/tw/jr-dong-ri-ben-da-fan-dian-tai-bei.html?checkin=2027-06-28&checkout=2027-07-02&group_adults=2&group_children=3&age=6&age=12&age=15&no_rooms=1&selected_currency=USD",
           "platform": "Booking.com",
-          "price_total_usd": 1389,
+          "price_total_usd": 1961,
           "price_nights": 4,
           "rating": "9.0",
-          "beds": "Connecting rooms, 4 twin beds",
+          "beds": "Executive connecting rooms",
           "pool": true,
-          "status": "option",
-          "notes": "Pool"
+          "status": "fallback",
+          "notes": "Pool. For these dates only the Executive Connecting Room was offered (about $490/night); two separate twin rooms were $1,267"
         }
       ],
       "place_id": "taipei"
     },
     {
       "place": "Kaohsiung",
-      "check_in": "2027-07-01",
-      "check_out": "2027-07-03",
+      "check_in": "2027-07-02",
+      "check_out": "2027-07-04",
       "nights": 2,
       "status": "to book",
-      "notes": "Undecided. Look for one room plus an extra bed first.",
+      "notes": "Undecided. Fri-Sat nights, so weekend prices. Look for one room plus an extra bed first.",
       "lodging_options": [
         {
           "name": "City Suites - Kaohsiung Chenai",
-          "url": "https://www.booking.com/hotel/tw/citysuites-kaohsiungchenai.html?checkin=2027-07-01&checkout=2027-07-03&group_adults=2&group_children=3&age=6&age=12&age=15&no_rooms=1&selected_currency=USD",
+          "url": "https://www.booking.com/hotel/tw/citysuites-kaohsiungchenai.html?checkin=2027-07-02&checkout=2027-07-04&group_adults=2&group_children=3&age=6&age=12&age=15&no_rooms=1&selected_currency=USD",
           "platform": "Booking.com",
-          "price_total_usd": 300,
+          "price_total_usd": 516,
           "price_nights": 2,
           "rating": "8.5",
           "beds": "One room, 3 double beds",
@@ -537,9 +521,9 @@
         },
         {
           "name": "TAI Urban Resort",
-          "url": "https://www.booking.com/hotel/tw/cheng-yi-jiu-dian.html?checkin=2027-07-01&checkout=2027-07-03&group_adults=2&group_children=3&age=6&age=12&age=15&no_rooms=1&selected_currency=USD",
+          "url": "https://www.booking.com/hotel/tw/cheng-yi-jiu-dian.html?checkin=2027-07-02&checkout=2027-07-04&group_adults=2&group_children=3&age=6&age=12&age=15&no_rooms=1&selected_currency=USD",
           "platform": "Booking.com",
-          "price_total_usd": 485,
+          "price_total_usd": 553,
           "price_nights": 2,
           "rating": "9.2",
           "beds": "Japanese-style quad, 2 full beds",
@@ -549,9 +533,9 @@
         },
         {
           "name": "Hotel Nikko Kaohsiung",
-          "url": "https://www.booking.com/hotel/tw/nikko-kaohsiung.html?checkin=2027-07-01&checkout=2027-07-03&group_adults=2&group_children=3&age=6&age=12&age=15&no_rooms=1&selected_currency=USD",
+          "url": "https://www.booking.com/hotel/tw/nikko-kaohsiung.html?checkin=2027-07-02&checkout=2027-07-04&group_adults=2&group_children=3&age=6&age=12&age=15&no_rooms=1&selected_currency=USD",
           "platform": "Booking.com",
-          "price_total_usd": 766,
+          "price_total_usd": 930,
           "price_nights": 2,
           "rating": "9.3",
           "beds": "Two rooms",
@@ -561,9 +545,9 @@
         },
         {
           "name": "Kaohsiung Marriott Hotel",
-          "url": "https://www.booking.com/hotel/tw/kaohsiung-marriott.html?checkin=2027-07-01&checkout=2027-07-03&group_adults=2&group_children=3&age=6&age=12&age=15&no_rooms=1&selected_currency=USD",
+          "url": "https://www.booking.com/hotel/tw/kaohsiung-marriott.html?checkin=2027-07-02&checkout=2027-07-04&group_adults=2&group_children=3&age=6&age=12&age=15&no_rooms=1&selected_currency=USD",
           "platform": "Booking.com",
-          "price_total_usd": 771,
+          "price_total_usd": 865,
           "price_nights": 2,
           "rating": "9.1",
           "beds": "Two rooms (no extra beds offered)",
@@ -576,18 +560,18 @@
     },
     {
       "place": "Kenting",
-      "check_in": "2027-07-03",
+      "check_in": "2027-07-04",
       "check_out": "2027-07-06",
-      "nights": 3,
+      "nights": 2,
       "status": "to book",
       "notes": "Undecided. Ask any Airbnb host for their minsu (homestay) license number before booking.",
       "lodging_options": [
         {
           "name": "Hengchun townhouse with balcony pool",
-          "url": "https://www.airbnb.com/rooms/1093420964152115580?check_in=2027-07-03&check_out=2027-07-06&adults=3&children=2&currency=USD",
+          "url": "https://www.airbnb.com/rooms/1093420964152115580?check_in=2027-07-04&check_out=2027-07-06&adults=3&children=2&currency=USD",
           "platform": "Airbnb",
-          "price_total_usd": 588,
-          "price_nights": 3,
+          "price_total_usd": 392,
+          "price_nights": 2,
           "rating": "4.88 (8 reviews)",
           "beds": "2 bedrooms: queen + 2 singles; 2 queens",
           "pool": true,
@@ -596,10 +580,10 @@
         },
         {
           "name": "Small Day ocean-view villa",
-          "url": "https://www.airbnb.com/rooms/8113104?check_in=2027-07-03&check_out=2027-07-06&adults=3&children=2&currency=USD",
+          "url": "https://www.airbnb.com/rooms/8113104?check_in=2027-07-04&check_out=2027-07-06&adults=3&children=2&currency=USD",
           "platform": "Airbnb",
-          "price_total_usd": 437,
-          "price_nights": 3,
+          "price_total_usd": 294,
+          "price_nights": 2,
           "rating": "4.86 (77 reviews)",
           "beds": "2 bedrooms, 3 queens",
           "pool": false,
@@ -608,10 +592,10 @@
         },
         {
           "name": "DaiDaivilla",
-          "url": "https://www.airbnb.com/rooms/888774443752447535?check_in=2027-07-03&check_out=2027-07-06&adults=3&children=2&currency=USD",
+          "url": "https://www.airbnb.com/rooms/888774443752447535?check_in=2027-07-04&check_out=2027-07-06&adults=3&children=2&currency=USD",
           "platform": "Airbnb",
-          "price_total_usd": 778,
-          "price_nights": 3,
+          "price_total_usd": 469,
+          "price_nights": 2,
           "rating": "5.0 (3 reviews)",
           "beds": "2 bedrooms, 4 beds",
           "pool": true,
@@ -620,10 +604,10 @@
         },
         {
           "name": "Hillside bungalow",
-          "url": "https://www.airbnb.com/rooms/1295417727494020775?check_in=2027-07-03&check_out=2027-07-06&adults=3&children=2&currency=USD",
+          "url": "https://www.airbnb.com/rooms/1295417727494020775?check_in=2027-07-04&check_out=2027-07-06&adults=3&children=2&currency=USD",
           "platform": "Airbnb",
-          "price_total_usd": 861,
-          "price_nights": 3,
+          "price_total_usd": 540,
+          "price_nights": 2,
           "rating": "4.92 (38 reviews)",
           "beds": "3 bedrooms, 4 queens",
           "pool": false,
@@ -662,13 +646,27 @@
       "check_out": "2027-07-10",
       "nights": 1,
       "status": "to book",
-      "notes": "Plan: same hotel as the first Taipei stay. Not yet priced.",
+      "notes": "Plan: same hotel as the first Taipei stay. Shangri-La family room priced at $408 for this night (+ about $65 extra bed).",
+      "lodging_options": [
+        {
+          "name": "Shangri-La Far Eastern, Taipei",
+          "url": "https://www.booking.com/hotel/tw/shangri-la-s-far-eastern-plaza-taipei.html?checkin=2027-07-09&checkout=2027-07-10&group_adults=2&group_children=3&age=6&age=12&age=15&no_rooms=1&selected_currency=USD",
+          "platform": "Booking.com",
+          "price_total_usd": 408,
+          "price_nights": 1,
+          "rating": "8.9",
+          "beds": "Grand Deluxe Family Room + extra bed",
+          "pool": true,
+          "status": "favorite",
+          "notes": "Same hotel as the first stay"
+        }
+      ],
       "place_id": "taipei"
     }
   ],
   "ground_transport": [
     {
-      "date": "2027-07-01",
+      "date": "2027-07-02",
       "mode": "High-speed rail",
       "from": "Taipei",
       "to": "Zuoying (Kaohsiung)",
@@ -676,11 +674,11 @@
       "status": "to book"
     },
     {
-      "date": "2027-07-03",
+      "date": "2027-07-04",
       "mode": "Rental car",
       "from": "Kaohsiung",
       "to": "Taitung (one-way drop)",
-      "duration": "6 days (Jul 3-9)",
+      "duration": "5 days (Jul 4-9)",
       "status": "to book",
       "notes": "7-seater or SUV. Confirm one-way fee. Each driver needs an International Driving Permit (AAA) plus US license."
     },
@@ -696,20 +694,20 @@
   "budget": [
     {
       "item": "Flights, 5 travelers",
-      "low": 8555,
-      "high": 8986,
+      "low": 8119,
+      "high": 8422,
       "status": "estimate",
-      "notes": "$8,986 booking direct with Cathay; $8,555 lowest third-party (Nov 27, 2026, 5 adults). Child fares may differ."
+      "notes": "$8,422 booking direct with Cathay; $8,119 lowest third-party (Nov 29, 2026, 5 adults). Child fare may lower the 6-year-old's ticket slightly."
     },
     {
-      "item": "Lodging, 12 of 13 nights (Jul 9 Taipei not priced)",
-      "low": 2792,
-      "high": 3888,
+      "item": "Lodging, 12 nights",
+      "low": 3338,
+      "high": 4423,
       "status": "estimate",
-      "notes": "Low: Sotetsu + City Suites + Small Day villa + Hi Loma'. High: Shangri-La with extra bed + Howard Plaza-level Kaohsiung + hillside bungalow + Hi Loma'. Nov 27, 2026 searches."
+      "notes": "Low: Sotetsu + City Suites + Small Day villa + Hi Loma' + Shangri-La last night. High: Shangri-La with extra bed throughout Taipei + Nikko (two rooms) + hillside bungalow + Hi Loma'. Nov 29, 2026 searches; extra beds estimated at $65/night."
     },
     {
-      "item": "Rental car, 6 days one-way",
+      "item": "Rental car, 5 days one-way",
       "low": null,
       "high": null,
       "status": "unknown"
@@ -749,7 +747,7 @@
   ],
   "open_items": [
     {
-      "task": "Book the Cathay round trip on cathaypacific.com; check fare rules (changes, refunds, seat selection)",
+      "task": "Book the Cathay round trip (Sat night Jun 26 out, Sat Jul 10 back) on cathaypacific.com; check fare rules (changes, refunds, seat selection)",
       "when": "Now",
       "status": "open"
     },
@@ -779,7 +777,7 @@
       "status": "open"
     },
     {
-      "task": "Book Taipei hotel, 4 + 1 nights (Shangri-La preferred); ask for early check-in Jun 27",
+      "task": "Book Taipei hotel, 4 + 1 nights (Shangri-La preferred); ask for early check-in Jun 28",
       "when": "Winter",
       "status": "open"
     },
@@ -799,7 +797,7 @@
       "status": "open"
     },
     {
-      "task": "Check Weiwuying programming for Jul 1-2",
+      "task": "Check Weiwuying programming for Jul 2-3",
       "when": "Spring",
       "status": "open"
     },
@@ -822,7 +820,7 @@
   "risks": [
     {
       "risk": "Typhoon season",
-      "detail": "July-September; August is the peak. East coast and Kenting most exposed. Three-night bases give slack: skip a day trip and stay put if a storm comes."
+      "detail": "July-September; August is the peak. East coast and Kenting most exposed. Multi-night bases give slack: skip a day trip and stay put if a storm comes."
     },
     {
       "risk": "Heat and afternoon rain",
@@ -910,13 +908,13 @@
   "journeys": [
     {
       "label": "BOS→TPE",
-      "duration": "via HKG, 20h05",
-      "start_day": "2027-06-25",
-      "end_day": "2027-06-27"
+      "duration": "via HKG, 19h10",
+      "start_day": "2027-06-26",
+      "end_day": "2027-06-28"
     },
     {
       "label": "TPE→BOS",
-      "duration": "via HKG, 23h05",
+      "duration": "via HKG, 24h15",
       "start_day": "2027-07-10",
       "end_day": "2027-07-10"
     }
@@ -925,13 +923,17 @@
     {
       "option": "Turkish Airlines via Istanbul",
       "detail": "11.5-hour Istanbul layover out, 2 nights in Istanbul back; evening departure; $8,220 for 5 (Ecofly). Dropped for a shorter route and 2 more nights in Taiwan."
+    },
+    {
+      "option": "Cathay Friday night (1:45 AM Sat Jun 26)",
+      "detail": "$8,987 for 5 on Nov 29, 2026; one more night in Taiwan. Dropped for the cheaper Saturday-night departure."
     }
   ],
   "nature_highlights": [
     {
       "name": "Yangmingshan National Park",
       "near": "Taipei",
-      "day": "2027-06-30",
+      "day": "2027-07-01",
       "detail": "Qingtiangang grassland with water buffalo, Xiaoyoukeng fumaroles; under an hour's drive",
       "status": "planned",
       "place_id": "qingtiangang"
@@ -939,7 +941,7 @@
     {
       "name": "Kenting National Park coast",
       "near": "Kenting",
-      "day": "2027-07-03 to 2027-07-05",
+      "day": "2027-07-04 to 2027-07-05",
       "detail": "Houbihu tide pools; sunset cliffs near Eluanbi",
       "status": "planned",
       "place_id": "houbihu"
@@ -1313,7 +1315,7 @@
   ],
   "routes": [
     {
-      "date": "2027-06-27",
+      "date": "2027-06-28",
       "mode": "flight",
       "label": "HKG → TPE",
       "path": [
@@ -1328,7 +1330,7 @@
       ]
     },
     {
-      "date": "2027-06-27",
+      "date": "2027-06-28",
       "mode": "car",
       "label": "Airport → Taipei",
       "path": [
@@ -1343,7 +1345,7 @@
       ]
     },
     {
-      "date": "2027-06-30",
+      "date": "2027-07-01",
       "mode": "car",
       "label": "Yangmingshan",
       "path": [
@@ -1366,7 +1368,7 @@
       ]
     },
     {
-      "date": "2027-07-01",
+      "date": "2027-07-02",
       "mode": "rail",
       "label": "High-speed rail",
       "path": [
@@ -1393,7 +1395,7 @@
       ]
     },
     {
-      "date": "2027-07-03",
+      "date": "2027-07-04",
       "mode": "car",
       "label": "Drive to Kenting",
       "path": [
