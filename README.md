@@ -2,7 +2,7 @@
 
 Live site: **https://linglab.org/taiwan/**
 
-A family trip dashboard for Jun 26 – Jul 10, 2027 (Boston → Hong Kong → Taiwan, 12 nights, 5 home bases).
+A family trip dashboard for Jun 25 – Jul 10, 2027 (Boston → Hong Kong stopover, 1 night → Taiwan, 12 nights, 5 home bases).
 
 ## How it's built
 

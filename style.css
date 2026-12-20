@@ -6,6 +6,7 @@
   --line: #ebe3d6;
   --accent: #e5484d;          /* lantern red */
   --accent-soft: #fde7e4;
+  --hongkong: #c2417a;
   --taipei: #4b5fc1;
   --south: #f29a2e;
   --east: #12a594;
@@ -23,7 +24,7 @@
   :root {
     --paper: #121619; --card: #1b2125; --ink: #eef0ee; --muted: #9aa4aa; --line: #2b3338;
     --accent: #ff6b6b; --accent-soft: #3a2224;
-    --taipei: #7f93ff; --south: #ffb057; --east: #3fd0bd; --transit: #8a949b;
+    --hongkong: #f07aae; --taipei: #7f93ff; --south: #ffb057; --east: #3fd0bd; --transit: #8a949b;
     --estimate-bg: #3a2f12; --estimate-fg: #f6d27a;
     --tobook-bg: #1f2b3d;   --tobook-fg: #a9c3ec;
     --booked-bg: #17331f;   --booked-fg: #85dca0;
@@ -96,7 +97,7 @@ section { padding: 40px 0 6px; }
 .chip:not(.active):hover { transform: translateY(-2px); }
 .scrub-legend { display: flex; gap: 14px; flex-wrap: wrap; font-size: 12px; color: var(--muted); margin-top: 2px; }
 .scrub-legend i { display: inline-block; width: 10px; height: 10px; border-radius: 3px; margin-right: 4px; vertical-align: -1px; }
-.r-taipei { background: var(--taipei); } .r-south { background: var(--south); } .r-east { background: var(--east); } .r-transit { background: var(--transit); }
+.r-hongkong { background: var(--hongkong); } .r-taipei { background: var(--taipei); } .r-south { background: var(--south); } .r-east { background: var(--east); } .r-transit { background: var(--transit); }
 
 /* ---------- player ---------- */
 .player-body { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(320px, 1fr); gap: 16px; margin-top: 10px; align-items: start; }

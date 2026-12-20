@@ -11,7 +11,7 @@ const DOWS = ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
 const BOOKING_STATUSES = ['estimate', 'to book', 'booked'];
 const BUDGET_STATUSES = ['unknown', 'estimate', 'booked'];
 const OPTION_STATUSES = ['favorite', 'option', 'fallback', 'booked', 'ruled out'];
-const REGION_LABEL = { taipei: 'Taipei', south: 'South', east: 'East coast', transit: 'Travel' };
+const REGION_LABEL = { hongkong: 'Hong Kong', taipei: 'Taipei', south: 'South', east: 'East coast', transit: 'Travel' };
 const MODE_ICON = { flight: '✈️', layover: '⏳', rail: '🚄', car: '🚗' };
 const ICONS = [
   [/birthday/i, '🎂'], [/check in/i, '🏨'], [/lunch|dinner|night market|eat/i, '🍜'], [/tide|pool/i, '🦀'],
@@ -133,7 +133,7 @@ function renderHero() {
   const bk = bookings(); const nb = bk.filter((b) => b.status === 'booked').length; const paid = s.flight_paid_usd;
   $('#hero-stats').innerHTML = [
     `<div class="stat"><b>${fmtDate(s.depart, false)} – ${fmtDate(s.return, false)}</b>${s.total_days} days</div>`,
-    `<div class="stat"><b>${s.nights.taiwan} nights</b>in Taiwan, ${s.hotel_bases} bases</div>`,
+    `<div class="stat"><b>${s.nights.taiwan} nights</b>in Taiwan, ${s.hotel_bases} bases${s.nights.hong_kong ? ` + ${s.nights.hong_kong} in Hong Kong` : ''}</div>`,
     `<div class="stat"><b>${data.travelers.count} of us</b>${data.travelers.adults} adults + kids ${(data.travelers.children_ages || []).join(', ') || data.travelers.children}</div>`,
     isNum(paid) ? `<div class="stat"><b>${money(paid)}</b>flights, booked</div>`
       : `<div class="stat est"><b>~${money(s.flight_estimate_total_usd)}</b>flights, estimate only</div>`,
@@ -381,7 +381,7 @@ function natureHTML() {
 
 /* ---------- places ---------- */
 function renderPlaces() {
-  const groups = [['all', 'All'], ['taipei', 'Taipei'], ['south', 'South'], ['east', 'East coast'], ['transit', 'Getting there']];
+  const groups = [['all', 'All'], ['hongkong', 'Hong Kong'], ['taipei', 'Taipei'], ['south', 'South'], ['east', 'East coast'], ['transit', 'Getting there']];
   const list = (data.places || []).filter((p) => placeFilter === 'all' || p.region === placeFilter);
   $('#places').innerHTML = `
     <div class="sec-head"><div><h2>Places</h2><p>Photos to picture it, videos to feel it. Tap a photo or day to fly there on the map.</p></div>
@@ -439,8 +439,8 @@ function renderPlan() {
           <span><span class="view-only">${pill(bk[0].status)}</span><span class="edit-only">${sel('flights.*.status', BOOKING_STATUSES)}</span></span></div>
         <div class="price">${isNum(paid) ? `<span class="big">${money(paid)}</span> paid` : `<span class="big est">~${money(est)}</span><span class="note">for ${data.travelers.count}, Google Flights estimate, not a quote</span>`}</div>
         <div class="meter"><div class="meter-fill ${isNum(paid) ? 'paid' : ''}" style="width:${pct(shown)}%"></div>
-          ${!isNum(paid) && isNum(low) ? `<div class="meter-mark" title="Lowest third-party estimate" style="left:${pct(low)}%"></div>` : ''}</div>
-        <div class="meter-labels"><span>${isNum(paid) ? 'Paid' : `${Math.round((shown / budget) * 100)}% of the ~${money(budget)} budget${isNum(low) ? ` · line = lowest third-party ~${money(low)}` : ''}`}</span><span>${money(budget)}</span></div>
+          ${!isNum(paid) && isNum(low) && low < shown ? `<div class="meter-mark" title="Lowest third-party estimate" style="left:${pct(low)}%"></div>` : ''}</div>
+        <div class="meter-labels"><span>${isNum(paid) ? 'Paid' : `${Math.round((shown / budget) * 100)}% of the ~${money(budget)} budget${isNum(low) && low < shown ? ` · line = lowest third-party ~${money(low)}` : ''}`}</span><span>${money(budget)}</span></div>
         <div class="plan-grid" style="margin-top:14px">${journeys().map((j) => `<div>${journeyHTML(j)}</div>`).join('')}</div>
         <div class="x view-only">${data.flights[0]?.confirmation ? `Conf. <b>${esc(data.flights[0].confirmation)}</b>` : ''}</div>
         <div class="edit-only"><label class="f">Confirmation # (all legs)${txt('flights.*.confirmation', 'optional')}</label>
@@ -451,7 +451,8 @@ function renderPlan() {
           <tbody>${data.flights.map((l) => `<tr><td>${l.leg}</td><td><b>${esc(l.from)} → ${esc(l.to)}</b><div class="note">${esc(l.duration)}${l.stops === 0 ? ', nonstop' : ''}</div></td>
             <td>${fmtDate(l.depart_local)}, ${fmtTime(l.depart_local)}</td><td>${fmtDate(l.arrive_local)}, ${fmtTime(l.arrive_local)}</td><td class="note">${esc(l.note)}</td></tr>`).join('')}</tbody></table></div>
           <p class="note">${esc(s.flight_estimate_note)}</p>
-          ${s.fare_options.map((o) => `<p class="note">${esc(o.fare)}: ~${money(o.total_usd)}; ${esc(o.bags)}; refunds: ${esc(o.refund)}; changes: ${esc(o.changes)}</p>`).join('')}</details>
+          ${s.fare_options.map((o) => `<p class="note">${esc(o.fare)}: ~${money(o.total_usd)}; ${esc(o.bags)}; refunds: ${esc(o.refund)}; changes: ${esc(o.changes)}</p>`).join('')}
+          ${s.fare_note ? `<p class="note">${esc(s.fare_note)}</p>` : ''}</details>
       </div>
       <div class="card"><div class="ghead"><h3>🛏 Stays · ${data.stays.reduce((a, x) => a + x.nights, 0)} nights</h3></div><div class="rows">${stayRows}</div></div>
       <div class="card"><div class="ghead"><h3>🚆 Getting around</h3></div><div class="rows">${groundRows}</div>
