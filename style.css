@@ -354,3 +354,31 @@ body.has-draft { padding-bottom: 110px; }
 .ncard .nt { display: flex; justify-content: space-between; gap: 6px; align-items: flex-start; }
 .ncard .nd { margin-top: 3px; }
 @media (max-width: 560px) { .stay-head { grid-template-columns: 1fr; } .pc-row { grid-template-columns: 110px 1fr; } }
+
+/* ---------- critical docs ---------- */
+.folder { position: relative; margin-top: 8px; }
+.folder-tab { display: inline-block; background: #e9c46a; color: #4a3500; font: 700 13px var(--sans); padding: 7px 16px 6px; border-radius: 12px 12px 0 0; margin-left: 14px; }
+.folder-body { background: #f6dc8f; border-radius: var(--radius); padding: 14px; box-shadow: var(--shadow); display: grid; gap: 10px; }
+@media (prefers-color-scheme: dark) { .folder-tab { background: #8a6d22; color: #fff4d6; } .folder-body { background: #4a3c16; } }
+.doc-file { background: var(--card); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+.doc-file > summary { list-style: none; cursor: pointer; display: flex; align-items: center; gap: 10px; padding: 12px 14px; font-weight: 800; }
+.doc-file > summary::-webkit-details-marker { display: none; }
+.doc-file > summary .doc-title { flex: 1; }
+.doc-file[open] > summary { border-bottom: 1px dashed var(--line); }
+.doc-icon { font-size: 20px; }
+.doc-body { padding: 12px 16px 14px; display: grid; gap: 10px; }
+.doc-body p { margin: 0; }
+.doc-lock { background: var(--unknown-bg); color: var(--unknown-fg); border-radius: 10px; padding: 8px 12px; font-size: 13.5px; }
+.doc-facts { display: flex; flex-wrap: wrap; gap: 8px 22px; }
+.doc-facts > div { display: flex; flex-direction: column; font-size: 14.5px; }
+.doc-facts .note { font-size: 12px; }
+.doc-flights { display: grid; gap: 8px; }
+.doc-flight { display: grid; grid-template-columns: 74px 1fr auto; gap: 2px 12px; align-items: center; border: 1px solid var(--line); border-radius: 10px; padding: 8px 12px; }
+.df-num { grid-row: span 2; font-family: var(--display); font-weight: 700; font-size: 18px; color: var(--accent); }
+.df-route { font-size: 15px; }
+.df-arrow { color: var(--muted); margin: 0 4px; }
+.df-meta { grid-column: 2; font-size: 12.5px; }
+.df-seat { grid-row: 1 / span 2; grid-column: 3; font-size: 13px; text-align: right; }
+.doc-rules th { text-align: left; font-weight: 700; padding-right: 16px; white-space: nowrap; }
+.doc-rules th, .doc-rules td { font-size: 13.5px; padding: 4px 8px 4px 0; border-bottom: 1px solid var(--line); vertical-align: top; }
+@media (max-width: 600px) { .doc-flight { grid-template-columns: 1fr; } .df-num, .df-seat { grid-row: auto; grid-column: auto; text-align: left; } .df-meta { grid-column: auto; } }

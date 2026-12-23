@@ -5,7 +5,7 @@
     "status": "Draft plan. Nothing is booked. Dec 19, 2026 update (Emma's flight brief): add a 1-day Hong Kong stopover on the way out, leaving Friday night Jun 25 (option A). Flight and lodging prices are estimates from Nov 29, 2026 searches and will change; the stopover ticket itself has not been priced.",
     "currency": "USD",
     "note_for_builder": "Every item carries a status. Show estimates and unconfirmed items differently from confirmed ones. Do not present estimates as quotes.",
-    "updated": "2026-12-20",
+    "updated": "2026-12-23",
     "note_on_photos": "Photos are from Wikimedia Commons (each links to its file page for credit and license). Video buttons open a YouTube search. Map routes are drawn approximately."
   },
   "travelers": {
@@ -1845,6 +1845,122 @@
           113.9144
         ]
       ]
+    }
+  ],
+  "critical_docs": [
+    {
+      "id": "cx-family",
+      "title": "Cathay flight booking: Sam, Emma, Everett",
+      "kind": "flight booking",
+      "status": "booked",
+      "booked_on": "2026-12-23",
+      "source": "Cathay booking confirmation, Dec 23, 2026 (emailed to Sam)",
+      "reference_note": "Booking reference is in Sam's email and the Cathay app. It is kept off this page on purpose: this site is public, and the reference plus our last name is enough to change or cancel the booking.",
+      "passengers": [
+        "Sam (adult, Cathay member)",
+        "Emma (adult)",
+        "Everett (child)"
+      ],
+      "fare": "Economy Essential",
+      "total_usd": 5598.87,
+      "fare_breakdown": [
+        {
+          "who": "All 3 travelers",
+          "fare": 4053.0,
+          "carrier_surcharges": 1113.6,
+          "taxes": 432.27
+        }
+      ],
+      "flights": [
+        {
+          "flight": "CX811",
+          "from": "BOS",
+          "to": "HKG",
+          "depart_local": "2027-06-26T01:45",
+          "arrive_local": "2027-06-27T05:00",
+          "duration": "15h 15m",
+          "aircraft": "Airbus A350-1000",
+          "from_terminal": "Logan Terminal E",
+          "to_terminal": "HKG Terminal 1",
+          "seats": null
+        },
+        {
+          "flight": "CX488",
+          "from": "HKG",
+          "to": "TPE",
+          "depart_local": "2027-06-27T08:00",
+          "arrive_local": "2027-06-27T09:50",
+          "duration": "1h 50m",
+          "aircraft": "",
+          "from_terminal": "",
+          "to_terminal": "",
+          "seats": null
+        },
+        {
+          "flight": "CX565",
+          "from": "TPE",
+          "to": "HKG",
+          "depart_local": "2027-07-10T19:15",
+          "arrive_local": "2027-07-10T21:10",
+          "duration": "1h 55m",
+          "aircraft": "Boeing 777-300",
+          "from_terminal": "Taoyuan Terminal 1",
+          "to_terminal": "HKG Terminal 1",
+          "seats": null
+        },
+        {
+          "flight": "CX812",
+          "from": "HKG",
+          "to": "BOS",
+          "depart_local": "2027-07-11T19:10",
+          "arrive_local": "2027-07-11T23:05",
+          "duration": "15h 55m",
+          "aircraft": "Airbus A350-1000",
+          "from_terminal": "HKG Terminal 1",
+          "to_terminal": "Logan Terminal E",
+          "seats": null
+        }
+      ],
+      "baggage": "Each of us: 2 checked bags up to 23 kg (50 lb) each, plus 1 cabin bag up to 7 kg (15 lb). All free. On Jun 27 the 3-hour Hong Kong connection is on one ticket, so bags go straight through to Taipei.",
+      "seats_note": "Seats not picked yet. Regular seats are free on this fare (Manage Booking).",
+      "rules": [
+        {
+          "label": "Free cancellation until",
+          "value": "Thu Dec 24, 2026, 12:02 PM Boston time"
+        },
+        {
+          "label": "Change fee",
+          "value": "$150 per adult, $113 for Everett, plus any fare difference"
+        },
+        {
+          "label": "Cancellation fee",
+          "value": "$250 per adult, $188 for Everett"
+        },
+        {
+          "label": "No-show fee",
+          "value": "$250 per adult, $187 for Everett"
+        },
+        {
+          "label": "Standby for an earlier flight",
+          "value": "Not available on this fare"
+        },
+        {
+          "label": "Earns",
+          "value": "8,000 Asia Miles and 80 Status Points (Sam's membership)"
+        }
+      ],
+      "warnings": [
+        "Names on the ticket must match passports exactly.",
+        "Plan change: no Hong Kong night on the way out (straight on to Taipei Jun 27). The night in Hong Kong is now on the way home, Jul 10. The day-by-day plan below hasn't been updated yet."
+      ],
+      "manage_url": "https://www.cathaypacific.com/cx/en_US/manage-booking.html"
+    },
+    {
+      "id": "cx-girls",
+      "title": "Cathay flight booking: Emmy & Maya",
+      "kind": "flight booking",
+      "status": "to book",
+      "note": "Same flights as ours out (CX811 Jun 26, CX488 Jun 27) and back to Hong Kong (CX565 Jul 10, landing 9:10 PM), then home Sat Jul 24 on CX812 with their mom. Essential fare was $4,229.58 for the two of them on Dec 23."
     }
   ]
 }

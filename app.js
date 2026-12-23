@@ -472,6 +472,46 @@ function renderPlan() {
     </div>`;
 }
 
+/* ---------- critical docs ---------- */
+function docFlightHTML(f) {
+  return `<div class="doc-flight">
+    <div class="df-num">${esc(f.flight)}</div>
+    <div class="df-route"><b>${esc(f.from)}</b> ${fmtTime(f.depart_local)} <span class="note">${fmtDate(f.depart_local)}</span>
+      <span class="df-arrow">→</span> <b>${esc(f.to)}</b> ${fmtTime(f.arrive_local)} <span class="note">${fmtDate(f.arrive_local)}</span></div>
+    <div class="df-meta note">${[f.duration, f.aircraft, f.from_terminal ? `${f.from_terminal} → ${f.to_terminal}` : ''].filter(Boolean).map(esc).join(' · ')}</div>
+    <div class="df-seat">${f.seats ? `💺 ${esc(f.seats)}` : '<span class="unknown">no seats yet</span>'}</div>
+  </div>`;
+}
+function docHTML(doc, i) {
+  const body = doc.flights ? `
+      ${doc.reference_note ? `<p class="doc-lock">🔒 ${esc(doc.reference_note)}</p>` : ''}
+      <div class="doc-facts">
+        ${doc.passengers ? `<div><span class="note">Passengers</span><b>${doc.passengers.map(esc).join(', ')}</b></div>` : ''}
+        ${doc.fare ? `<div><span class="note">Fare</span><b>${esc(doc.fare)}</b></div>` : ''}
+        ${isNum(doc.total_usd) ? `<div><span class="note">Paid</span><b>$${doc.total_usd.toLocaleString('en-US', { minimumFractionDigits: 2 })}</b></div>` : ''}
+        ${doc.booked_on ? `<div><span class="note">Booked</span><b>${fmtDate(doc.booked_on, false)}, ${doc.booked_on.slice(0, 4)}</b></div>` : ''}
+      </div>
+      <div class="doc-flights">${doc.flights.map(docFlightHTML).join('')}</div>
+      ${doc.seats_note ? `<p class="note">💺 ${esc(doc.seats_note)}</p>` : ''}
+      ${doc.baggage ? `<p class="note">🧳 ${esc(doc.baggage)}</p>` : ''}
+      ${doc.rules?.length ? `<div class="table-wrap"><table class="doc-rules"><tbody>${doc.rules.map((r) => `<tr><th>${esc(r.label)}</th><td>${esc(r.value)}</td></tr>`).join('')}</tbody></table></div>` : ''}
+      ${doc.fare_breakdown?.length ? `<details class="mini"><summary>Fare breakdown</summary><div class="table-wrap"><table><thead><tr><th>Who</th><th class="num">Fare</th><th class="num">Carrier surcharges</th><th class="num">Taxes &amp; fees</th></tr></thead><tbody>
+        ${doc.fare_breakdown.map((b) => `<tr><td>${esc(b.who)}</td><td class="num">$${b.fare.toFixed(2)}</td><td class="num">$${b.carrier_surcharges.toFixed(2)}</td><td class="num">$${b.taxes.toFixed(2)}</td></tr>`).join('')}</tbody></table></div></details>` : ''}
+      ${(doc.warnings || []).map((w) => `<p class="note">⚠︎ ${esc(w)}</p>`).join('')}
+      <p class="note">${doc.manage_url ? `<a href="${esc(doc.manage_url)}" target="_blank" rel="noopener">Cathay Manage Booking ↗</a> · ` : ''}Source: ${esc(doc.source || '')}</p>`
+    : `<p class="note">${esc(doc.note || '')}</p>`;
+  return `<details class="doc-file" ${i === 0 ? 'open' : ''}>
+    <summary><span class="doc-icon">${/flight/i.test(doc.kind || '') ? '✈️' : '📄'}</span><span class="doc-title">${esc(doc.title)}</span>${pill(doc.status)}</summary>
+    <div class="doc-body">${body}</div></details>`;
+}
+function renderDocs() {
+  const docs = data.critical_docs || [];
+  $('#docs').innerHTML = `
+    <div class="sec-head"><div><h2>📁 Critical Docs</h2><p>Bookings and confirmations, copied from our emails. Times are local to each airport.</p></div></div>
+    <div class="folder"><div class="folder-tab">Critical Docs · ${docs.length} item${docs.length === 1 ? '' : 's'}</div>
+      <div class="folder-body">${docs.map(docHTML).join('') || '<p class="note">Nothing filed yet.</p>'}</div></div>`;
+}
+
 /* ---------- info ---------- */
 function renderInfo() {
   const wxColor = { Taipei: 'taipei', Kaohsiung: 'south', Kenting: 'south' };
@@ -502,7 +542,7 @@ function renderSaveBar() {
 
 function render({ keepMap = true } = {}) {
   document.body.classList.toggle('editing', editing);
-  renderHero(); renderScrubber(); renderDayPanel(); renderAllDays(); renderStay(); renderPlaces(); renderPlan(); renderInfo(); renderSaveBar();
+  renderHero(); renderScrubber(); renderDayPanel(); renderAllDays(); renderStay(); renderPlaces(); renderDocs(); renderPlan(); renderInfo(); renderSaveBar();
   if (!keepMap) { drawMapLayers(); updateMap(false); }
 }
 
