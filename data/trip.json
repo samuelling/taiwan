@@ -1,8 +1,8 @@
 {
   "meta": {
-    "title": "Taiwan family trip, summer 2027",
+    "title": "Taiwan 2027",
     "prepared": "2026-11-29",
-    "status": "Draft plan. Nothing is booked. Dec 19, 2026 update (Emma's flight brief): add a 1-day Hong Kong stopover on the way out, leaving Friday night Jun 25 (option A). Flight and lodging prices are estimates from Nov 29, 2026 searches and will change; the stopover ticket itself has not been priced.",
+    "status": "Flights are booked. Hotels, car and trains still to book.",
     "currency": "USD",
     "note_for_builder": "Every item carries a status. Show estimates and unconfirmed items differently from confirmed ones. Do not present estimates as quotes.",
     "updated": "2026-12-23",
@@ -12,7 +12,7 @@
     "count": 5,
     "adults": 2,
     "children": 3,
-    "notes": "Kids are 6, 12 and 15. Flights were priced with all 5 as adults; airline child fares usually stop at age 11, so only the 6-year-old might pay a little less (verify Cathay's child age band). The 6-year-old must sit next to an adult. Names on the booking must match passports exactly. Hotels often count the 12- and 15-year-olds as adults: book adjoining rooms or confirm bed setup for 5.",
+    "notes": "Kids will be 6, 12 and 15. The 6-year-old must sit next to an adult. Names on bookings must match passports exactly. Hotels often count the 12- and 15-year-olds as adults: book adjoining rooms or confirm bed setup for 5.",
     "home_airport": "BOS",
     "children_ages": [
       6,
@@ -21,118 +21,90 @@
     ]
   },
   "constraints": [
-    "Depart no earlier than Friday night Jun 25, 2027 (school ends that week). Current pick: leave Friday night; flight 1:45 AM Saturday Jun 26",
-    "Whole trip at most 17 days door to door, including a 1-day stopover in Hong Kong on the way out (one night there)",
+    "Depart no earlier than Friday night Jun 25, 2027 (school ends that week). Booked: 1:45 AM Saturday Jun 26",
+    "Whole trip at most 17 days door to door (booked: exactly 17), with one Hong Kong night, now on the way home",
     "Preferred evening departure between 4 PM and 11 PM. The Cathay flight leaves at 1:45 AM: accepted trade-off for the shortest route (it's Cathay's only Boston-Hong Kong departure)",
     "Flight budget roughly $10,000 total for 5",
-    "All 5 seated together on one reservation. Not basic economy, not split tickets",
+    "Everyone seated together. Booked as two tickets (Emmy and Maya fly home later), with the girls in the row right behind on every shared flight",
     "At least 3 days in Taipei after landing for mother-in-law's 80th birthday (main celebration tentatively Wed Jun 30)",
     "Not staying with family; need hotels throughout",
-    "Home Saturday Jul 10 so Sunday is free to recover before work and camp",
+    "Originally: home Saturday Jul 10 with Sunday to recover. Traded for the Hong Kong night: we now land Sunday Jul 11 at 11:05 PM",
     "Leisurely pace: fewer, longer home bases; less touring",
     "Lodging: one room with a cot or foldout when possible; connecting rooms next; two separate rooms last. AC is a must; pools are a bonus, not required",
     "Budget for lodging: up to about $450 a night for hotels; around $300 a night preferred"
   ],
   "summary": {
     "depart": "2027-06-25",
-    "depart_note": "Leave home Friday night; flight departs 1:45 AM Saturday Jun 26 (airline systems show Jun 26)",
-    "return": "2027-07-10",
-    "total_days": 16,
+    "depart_note": "Leave home Friday night; flight departs 1:45 AM Saturday Jun 26",
+    "return": "2027-07-11",
+    "total_days": 17,
     "nights": {
-      "taiwan": 12,
+      "taiwan": 13,
       "hong_kong": 1,
       "in_flight": 2
     },
     "hotel_bases": 5,
-    "flight_estimate_total_usd": 8987,
-    "flight_estimate_status": "estimate",
-    "flight_estimate_note": "Option A (Friday-night departure) was $8,987 for 5 on Google Flights, Nov 29, 2026, as a straight connection via Hong Kong. Not yet priced with the stopover: Cathay stopover fees vary by promotion, and Hong Kong adds a small departure tax for passengers 12 and over. Price the exact multi-city ticket on cathaypacific.com. The no-stopover Saturday baseline was $8,422 direct ($8,119 lowest third-party). Not booked; prices will move.",
-    "fare_options": [
-      {
-        "fare": "Option A, Cathay Economy, Friday night, straight connection (Nov 29 price; stopover not priced)",
-        "total_usd": 8987,
-        "bags": "1 carry-on + 1st checked bag free (per Google Flights)",
-        "refund": "Check fare rules at booking",
-        "changes": "Check fare rules at booking"
-      },
-      {
-        "fare": "Cathay Economy Light",
-        "total_usd": null,
-        "bags": "1 x 23 kg checked; regular and extra-legroom seats for a fee",
-        "refund": "Check at booking",
-        "changes": "Fee + fare difference"
-      },
-      {
-        "fare": "Cathay Economy Essential",
-        "total_usd": null,
-        "bags": "2 x 23 kg checked; regular seats free, extra-legroom for a fee",
-        "refund": "Check at booking",
-        "changes": "Fee + fare difference"
-      },
-      {
-        "fare": "Cathay Economy Flex",
-        "total_usd": null,
-        "bags": "2 x 23 kg checked; all seats free, extra-legroom included",
-        "refund": "Check at booking",
-        "changes": "Free + fare difference"
-      }
-    ],
     "flight_budget_usd": 10000,
-    "flight_paid_usd": null,
+    "flight_paid_usd": 9828.45,
     "lodging_budget_per_night_usd": {
       "preferred": 300,
       "max": 450
     },
-    "fare_note": "From Cathay's fare pages; US-origin rules can differ, so go by the booking screen. Seats together are a must: compare Light plus paid seats for 5 against Essential. Flex is only worth it if the dates still feel uncertain."
+    "flight_note": "Two Cathay bookings, both Economy Essential: $5,598.87 (Sam, Emma, Everett) + $4,229.58 (Emmy, Maya, home Jul 24)."
   },
   "flights": [
     {
       "leg": 1,
       "airline": "Cathay Pacific",
+      "flight": "CX811",
       "from": "BOS",
       "to": "HKG",
       "depart_local": "2027-06-26T01:45",
       "arrive_local": "2027-06-27T05:00",
-      "duration": "~15h15",
+      "duration": "15h 15m",
       "stops": 0,
-      "status": "estimate",
-      "note": "Nonstop, likely CX811 (confirm). Leave home Friday night Jun 25; the airline shows Jun 26. Arrival about 5 AM Sunday (approximate)"
+      "status": "booked",
+      "note": "Leave home Friday night"
     },
     {
       "leg": 2,
       "airline": "Cathay Pacific",
+      "flight": "CX488",
       "from": "HKG",
       "to": "TPE",
-      "depart_local": "2027-06-28T11:00",
-      "arrive_local": "2027-06-28T12:45",
-      "duration": "~1h45",
+      "depart_local": "2027-06-27T08:00",
+      "arrive_local": "2027-06-27T09:50",
+      "duration": "1h 50m",
       "stops": 0,
-      "status": "estimate",
-      "note": "Times are placeholders: pick a late-morning flight the day after the stopover (Cathay runs several a day). Over 24 hours in Hong Kong makes it a stopover; checked bags are collected in Hong Kong and re-checked"
+      "status": "booked",
+      "note": "3-hour connection in Hong Kong, bags go straight through"
     },
     {
       "leg": 3,
       "airline": "Cathay Pacific",
+      "flight": "CX565",
       "from": "TPE",
       "to": "HKG",
-      "depart_local": "2027-07-10T10:50",
-      "arrive_local": "2027-07-10T12:45",
-      "duration": "~1h55",
+      "depart_local": "2027-07-10T19:15",
+      "arrive_local": "2027-07-10T21:10",
+      "duration": "1h 55m",
       "stops": 0,
-      "status": "estimate",
-      "note": "Arrival time approximate. Stick with the 10:50 AM; avoid the 4:10 PM option with only 1 hour in Hong Kong"
+      "status": "booked",
+      "note": "Evening flight, then a night in Hong Kong"
     },
     {
       "leg": 4,
       "airline": "Cathay Pacific",
+      "flight": "CX812",
       "from": "HKG",
       "to": "BOS",
-      "depart_local": "2027-07-10T18:55",
-      "arrive_local": "2027-07-10T23:05",
-      "duration": "~16h10",
+      "depart_local": "2027-07-11T19:10",
+      "arrive_local": "2027-07-11T23:05",
+      "duration": "15h 55m",
       "stops": 0,
-      "status": "estimate",
-      "note": "Likely CX812 (confirm). About 6h10 airside connection; no Hong Kong entry, confirm bags are checked through to Boston. Lands Saturday night; Sunday free"
+      "status": "booked",
+      "note": "Sam, Emma and Everett",
+      "who": "Sam, Emma, Everett"
     }
   ],
   "days": [
@@ -172,31 +144,13 @@
     {
       "date": "2027-06-27",
       "dow": "Sun",
-      "region": "hongkong",
-      "place": "Hong Kong",
-      "overnight": "Hong Kong",
-      "plan": [
-        "Land Hong Kong about 5 AM; collect checked bags (stopover)",
-        "Hotel room: book from Saturday night for an immediate check-in, or ask for early check-in",
-        "Easy Hong Kong day; partly a jet-lag day",
-        "Early night"
-      ],
-      "places": [
-        "hongkong",
-        "hkg"
-      ],
-      "travel": []
-    },
-    {
-      "date": "2027-06-28",
-      "dow": "Mon",
       "region": "taipei",
       "place": "Taipei",
       "overnight": "Taipei",
       "plan": [
-        "Sleep in, then a late-morning Cathay flight to Taipei (pick it at booking)",
-        "Land TPE around midday",
-        "Check in, nap, easy dinner"
+        "Land Hong Kong 5:00 AM, connect (3 hours)",
+        "CX488 to Taipei at 8:00 AM, land 9:50 AM",
+        "Check in or drop bags at the hotel, nap, easy dinner"
       ],
       "places": [
         "taipei",
@@ -205,11 +159,31 @@
       ],
       "travel": [
         {
+          "mode": "layover",
+          "hours": 3,
+          "label": "Hong Kong connection"
+        },
+        {
           "mode": "flight",
-          "hours": 1.75,
+          "hours": 1.83,
           "label": "HKG → TPE"
         }
       ]
+    },
+    {
+      "date": "2027-06-28",
+      "dow": "Mon",
+      "region": "taipei",
+      "place": "Taipei",
+      "overnight": "Taipei",
+      "plan": [
+        "Free day: we now land a day earlier than the old plan",
+        "Slow start for jet lag"
+      ],
+      "places": [
+        "taipei"
+      ],
+      "travel": []
     },
     {
       "date": "2027-06-29",
@@ -458,15 +432,17 @@
     {
       "date": "2027-07-10",
       "dow": "Sat",
-      "region": "transit",
-      "place": "Taipei → Boston",
-      "overnight": "Home",
+      "region": "hongkong",
+      "place": "Taipei → Hong Kong",
+      "overnight": "Hong Kong",
       "plan": [
-        "Depart TPE 10:50 AM",
-        "About 6 hours to connect in Hong Kong",
-        "Land BOS 11:05 PM"
+        "Most of the day free in Taipei",
+        "CX565 to Hong Kong at 7:15 PM, land 9:10 PM",
+        "Emmy and Maya join their mom in Hong Kong (exact handoff to settle)",
+        "Night in Hong Kong"
       ],
       "places": [
+        "hongkong",
         "taipei",
         "tpe",
         "hkg"
@@ -474,17 +450,30 @@
       "travel": [
         {
           "mode": "flight",
-          "hours": 1.9,
+          "hours": 1.92,
           "label": "TPE → HKG"
-        },
-        {
-          "mode": "layover",
-          "hours": 6.17,
-          "label": "Hong Kong connection"
-        },
+        }
+      ]
+    },
+    {
+      "date": "2027-07-11",
+      "dow": "Sun",
+      "region": "transit",
+      "place": "Hong Kong → Boston",
+      "overnight": "Home",
+      "plan": [
+        "Free in Hong Kong until mid-afternoon",
+        "CX812 home at 7:10 PM",
+        "Land Boston 11:05 PM, still Sunday"
+      ],
+      "places": [
+        "hongkong",
+        "hkg"
+      ],
+      "travel": [
         {
           "mode": "flight",
-          "hours": 16.17,
+          "hours": 15.92,
           "label": "HKG → BOS"
         }
       ]
@@ -492,26 +481,16 @@
   ],
   "stays": [
     {
-      "place": "Hong Kong",
-      "check_in": "2027-06-27",
-      "check_out": "2027-06-28",
-      "nights": 1,
-      "status": "to book",
-      "notes": "Not priced yet. For 5: one room with a cot, or connecting rooms. Landing about 5 AM Sunday, so consider booking from Saturday night Jun 26 for an immediate check-in.",
-      "lodging_options": [],
-      "place_id": "hongkong"
-    },
-    {
       "place": "Taipei",
-      "check_in": "2027-06-28",
+      "check_in": "2027-06-27",
       "check_out": "2027-07-02",
-      "nights": 4,
+      "nights": 5,
       "status": "to book",
-      "notes": "Preferred: Shangri-La family room + extra bed. Arriving around midday Jun 28 from Hong Kong; ask for early check-in.",
+      "notes": "Preferred: Shangri-La family room + extra bed. We land at 9:50 AM on Jun 27, so ask for early check-in. Prices below were for 4 nights; we now need 5.",
       "lodging_options": [
         {
           "name": "Shangri-La Far Eastern, Taipei",
-          "url": "https://www.booking.com/hotel/tw/shangri-la-s-far-eastern-plaza-taipei.html?checkin=2027-06-28&checkout=2027-07-02&group_adults=2&group_children=3&age=6&age=12&age=15&no_rooms=1&selected_currency=USD",
+          "url": "https://www.booking.com/hotel/tw/shangri-la-s-far-eastern-plaza-taipei.html?checkin=2027-06-27&checkout=2027-07-02&group_adults=2&group_children=3&age=6&age=12&age=15&no_rooms=1&selected_currency=USD",
           "platform": "Booking.com",
           "price_total_usd": 1439,
           "price_nights": 4,
@@ -523,7 +502,7 @@
         },
         {
           "name": "Sotetsu Grand Fresa Taipei Ximen",
-          "url": "https://www.booking.com/hotel/tw/xiang-tie-fan-dian-tai-bei-xi-men-zhong-zheng-qu.html?checkin=2027-06-28&checkout=2027-07-02&group_adults=2&group_children=3&age=6&age=12&age=15&no_rooms=1&selected_currency=USD",
+          "url": "https://www.booking.com/hotel/tw/xiang-tie-fan-dian-tai-bei-xi-men-zhong-zheng-qu.html?checkin=2027-06-27&checkout=2027-07-02&group_adults=2&group_children=3&age=6&age=12&age=15&no_rooms=1&selected_currency=USD",
           "platform": "Booking.com",
           "price_total_usd": 1274,
           "price_nights": 4,
@@ -535,7 +514,7 @@
         },
         {
           "name": "Hotel Metropolitan Premier Taipei",
-          "url": "https://www.booking.com/hotel/tw/jr-dong-ri-ben-da-fan-dian-tai-bei.html?checkin=2027-06-28&checkout=2027-07-02&group_adults=2&group_children=3&age=6&age=12&age=15&no_rooms=1&selected_currency=USD",
+          "url": "https://www.booking.com/hotel/tw/jr-dong-ri-ben-da-fan-dian-tai-bei.html?checkin=2027-06-27&checkout=2027-07-02&group_adults=2&group_children=3&age=6&age=12&age=15&no_rooms=1&selected_currency=USD",
           "platform": "Booking.com",
           "price_total_usd": 1961,
           "price_nights": 4,
@@ -711,6 +690,16 @@
         }
       ],
       "place_id": "taipei"
+    },
+    {
+      "place": "Hong Kong",
+      "check_in": "2027-07-10",
+      "check_out": "2027-07-11",
+      "nights": 1,
+      "status": "to book",
+      "notes": "Not priced yet. We land at 9:10 PM and fly home at 7:10 PM the next day, so ask about late checkout. Rooms for 3 or 5, depending on when the girls join their mom.",
+      "lodging_options": [],
+      "place_id": "hongkong"
     }
   ],
   "ground_transport": [
@@ -742,32 +731,24 @@
   ],
   "budget": [
     {
-      "item": "Flights, 5 travelers",
-      "low": 8987,
-      "high": 8987,
-      "status": "estimate",
-      "notes": "Option A (Friday night), $8,987 for 5 on Nov 29, 2026 as a straight connection. Stopover fee and Hong Kong departure tax not included (see the next line)."
+      "item": "Flights, all 5",
+      "low": 9828.45,
+      "high": 9828.45,
+      "status": "booked",
+      "notes": "Two Cathay bookings, both Economy Essential: $5,598.87 (Sam, Emma, Everett) + $4,229.58 (Emmy, Maya, home Jul 24)."
     },
     {
-      "item": "Cathay stopover fee + Hong Kong departure tax",
+      "item": "Hong Kong hotel, 1 night",
       "low": null,
       "high": null,
-      "status": "unknown",
-      "notes": "Some Cathay promotions waive the stopover fee; the tax applies to passengers 12 and over."
+      "status": "unknown"
     },
     {
-      "item": "Hong Kong hotel, 1-2 nights",
-      "low": null,
-      "high": null,
-      "status": "unknown",
-      "notes": "Two nights if booked from Saturday night for a 5 AM check-in."
-    },
-    {
-      "item": "Lodging in Taiwan, 12 nights",
-      "low": 3338,
-      "high": 4423,
+      "item": "Lodging in Taiwan, 13 nights",
+      "low": 3657,
+      "high": 4848,
       "status": "estimate",
-      "notes": "Low: Sotetsu + City Suites + Small Day villa + Hi Loma' + Shangri-La last night. High: Shangri-La with extra bed throughout Taipei + Nikko (two rooms) + hillside bungalow + Hi Loma'. Nov 29, 2026 searches; extra beds estimated at $65/night."
+      "notes": "Low: Sotetsu + City Suites + Small Day villa + Hi Loma' + Shangri-La last night. High: Shangri-La with extra bed throughout Taipei + Nikko (two rooms) + hillside bungalow + Hi Loma'. Nov 29, 2026 searches; extra beds estimated at $65/night. Extra Taipei night (Jun 27) added at the same nightly prices: +$319 low, +$425 high."
     },
     {
       "item": "Rental car, 5 days one-way",
@@ -810,43 +791,33 @@
   ],
   "open_items": [
     {
-      "task": "Price stopover options A, B and C as multi-city tickets on cathaypacific.com (Hong Kong entered as a stop); compare totals including any stopover fee",
+      "task": "Last chance to cancel flights for free: noon, Thu Dec 24",
       "when": "Now",
       "status": "open"
     },
     {
-      "task": "Pick the fare type: Light plus paid seats for 5, or Essential (free seats, 2 bags each)",
+      "task": "Girls' mom books CX812 on Jul 24, seat 46C (next to them)",
       "when": "Now",
       "status": "open"
     },
     {
-      "task": "Check all five passports are valid at least 6 months past Jun 28, 2027 (kids' passports last only 5 years)",
+      "task": "Check all five passports are valid at least 6 months past our trip (kids' passports last only 5 years)",
       "when": "Now",
       "status": "open"
     },
     {
-      "task": "Decide: book now, or set a Google Flights price alert for a week or two",
-      "when": "Now",
+      "task": "Add passport details to both Cathay bookings",
+      "when": "Winter",
       "status": "open"
     },
     {
-      "task": "Book the Cathay ticket direct: out Fri night Jun 25 (airline date Jun 26) with the Hong Kong stopover, back Sat Jul 10 at 10:50 AM",
-      "when": "Soon",
+      "task": "Book one Hong Kong night, Jul 10 (land 9:10 PM; ask for late checkout)",
+      "when": "Winter",
       "status": "open"
     },
     {
-      "task": "At booking: choose seats for all 5 together on every leg (6-year-old next to an adult); check names and birth dates match passports; add Asia Miles or AAdvantage numbers",
-      "when": "At booking",
-      "status": "open"
-    },
-    {
-      "task": "Confirm all four flight numbers and times, including a late-morning HKG → TPE on Jun 28",
-      "when": "At booking",
-      "status": "open"
-    },
-    {
-      "task": "Book a Hong Kong hotel for 5 (cot or connecting rooms), likely from Saturday night Jun 26",
-      "when": "After flights",
+      "task": "Settle where and when Emmy and Maya meet their mom in Hong Kong",
+      "when": "Spring",
       "status": "open"
     },
     {
@@ -880,7 +851,7 @@
       "status": "open"
     },
     {
-      "task": "Book Taipei hotel, 4 + 1 nights (Shangri-La preferred); ask for early check-in Jun 28 (arriving around midday from Hong Kong)",
+      "task": "Book Taipei hotel, 5 + 1 nights (Shangri-La preferred); ask for early check-in Jun 27 (we land at 9:50 AM)",
       "when": "Winter",
       "status": "open"
     },
@@ -913,6 +884,16 @@
       "task": "Watch for Cathay schedule changes to the 1:45 AM departure",
       "when": "Until departure",
       "status": "open"
+    },
+    {
+      "task": "Book Cathay flights for all 5",
+      "when": "Dec 23",
+      "status": "done"
+    },
+    {
+      "task": "Pick seats together on every leg",
+      "when": "Dec 23",
+      "status": "done"
     }
   ],
   "risks": [
@@ -925,23 +906,23 @@
       "detail": "Hot and humid everywhere in Taiwan. Plan outdoor time for mornings and evenings."
     },
     {
-      "risk": "5 AM Hong Kong arrival",
-      "detail": "The Hong Kong day starts after an overnight flight, so it's partly a jet-lag day. Rooms usually aren't ready at 5 AM: book from Saturday night or ask for early check-in."
-    },
-    {
-      "risk": "Tight outbound connection if no stopover",
-      "detail": "Only relevant if we drop the stopover: the straight connection is about 2h10 in Hong Kong. Fine on one ticket (Cathay rebooks), but little margin."
+      "risk": "Early Hong Kong connection",
+      "detail": "We land at 5:00 AM after 15 hours and leave again at 8:00 AM. It's one ticket, so Cathay rebooks us if the first flight runs late."
     },
     {
       "risk": "Late first night",
       "detail": "Boarding around 1 AM after a full Friday (last school week). Plan a quiet evening, eat before the airport, and expect the kids to sleep most of the 15-hour flight."
     },
     {
-      "risk": "Late arrival home",
-      "detail": "Lands BOS 11:05 PM Saturday; Sunday is for recovery."
+      "risk": "Late Sunday landing",
+      "detail": "We land at 11:05 PM Sunday Jul 11, with work and camp the next morning. No recovery day."
     }
   ],
   "sources": [
+    {
+      "title": "Cathay Pacific booking confirmations, Dec 23, 2026",
+      "url": null
+    },
     {
       "title": "Emma's flight booking brief for Sam (Dec 19, 2026 update)",
       "url": null
@@ -1015,27 +996,11 @@
       "url": null
     }
   ],
-  "journeys": [
-    {
-      "label": "BOS→HKG",
-      "duration": "nonstop, ~15h",
-      "start_day": "2027-06-25",
-      "end_day": "2027-06-27"
-    },
-    {
-      "label": "HKG→TPE",
-      "duration": "~1h45, after the stopover",
-      "start_day": "2027-06-28",
-      "end_day": "2027-06-28"
-    },
-    {
-      "label": "TPE→BOS",
-      "duration": "via HKG, 24h15",
-      "start_day": "2027-07-10",
-      "end_day": "2027-07-10"
-    }
-  ],
   "alternatives_considered": [
+    {
+      "option": "Hong Kong night on the way out (Emma's Dec 19 option A)",
+      "detail": "Home Saturday Jul 10. We moved the Hong Kong night to the way home, which adds a Taipei day at the start."
+    },
     {
       "option": "B: Leave Saturday night Jun 26, home Sunday Jul 11",
       "detail": "Hong Kong day Mon Jun 28, Taipei from Tue Jun 29; 16 days, 12 nights in Taiwan, but every Taiwan date shifts a day and we lose the Sunday recovery day. The 80th birthday (Wed Jun 30) would fall on the first full day after a long trip."
@@ -1470,52 +1435,6 @@
   "routes": [
     {
       "date": "2027-06-27",
-      "mode": "rail",
-      "label": "Airport → Hong Kong (approximate)",
-      "path": [
-        [
-          22.3089,
-          113.9144
-        ],
-        [
-          22.33,
-          114.05
-        ],
-        [
-          22.3048,
-          114.1615
-        ],
-        [
-          22.2855,
-          114.1577
-        ]
-      ]
-    },
-    {
-      "date": "2027-06-28",
-      "mode": "rail",
-      "label": "Hong Kong → airport (approximate)",
-      "path": [
-        [
-          22.2855,
-          114.1577
-        ],
-        [
-          22.3048,
-          114.1615
-        ],
-        [
-          22.33,
-          114.05
-        ],
-        [
-          22.3089,
-          113.9144
-        ]
-      ]
-    },
-    {
-      "date": "2027-06-28",
       "mode": "flight",
       "label": "HKG → TPE",
       "path": [
@@ -1530,7 +1449,7 @@
       ]
     },
     {
-      "date": "2027-06-28",
+      "date": "2027-06-27",
       "mode": "car",
       "label": "Airport → Taipei",
       "path": [
@@ -1845,6 +1764,52 @@
           113.9144
         ]
       ]
+    },
+    {
+      "date": "2027-07-10",
+      "mode": "rail",
+      "label": "Airport → Hong Kong (approximate)",
+      "path": [
+        [
+          22.3089,
+          113.9144
+        ],
+        [
+          22.33,
+          114.05
+        ],
+        [
+          22.3048,
+          114.1615
+        ],
+        [
+          22.2855,
+          114.1577
+        ]
+      ]
+    },
+    {
+      "date": "2027-07-11",
+      "mode": "rail",
+      "label": "Hong Kong → airport (approximate)",
+      "path": [
+        [
+          22.2855,
+          114.1577
+        ],
+        [
+          22.3048,
+          114.1615
+        ],
+        [
+          22.33,
+          114.05
+        ],
+        [
+          22.3089,
+          113.9144
+        ]
+      ]
     }
   ],
   "critical_docs": [
@@ -1882,7 +1847,13 @@
           "aircraft": "Airbus A350-1000",
           "from_terminal": "Logan Terminal E",
           "to_terminal": "HKG Terminal 1",
-          "seats": null
+          "seats": "47A, 47B, 47C",
+          "seating": {
+            "Sam": "47A",
+            "Emma": "47B",
+            "Everett": "47C"
+          },
+          "cabin": "ABC DEG HJK"
         },
         {
           "flight": "CX488",
@@ -1894,7 +1865,13 @@
           "aircraft": "Airbus A330-300",
           "from_terminal": "HKG Terminal 1",
           "to_terminal": "Taoyuan Terminal 1",
-          "seats": null
+          "seats": "45A, 45C, 45D",
+          "seating": {
+            "Everett": "45A",
+            "Emma": "45C",
+            "Sam": "45D"
+          },
+          "cabin": "AC DEFG HK"
         },
         {
           "flight": "CX565",
@@ -1906,7 +1883,13 @@
           "aircraft": "Boeing 777-300",
           "from_terminal": "Taoyuan Terminal 1",
           "to_terminal": "HKG Terminal 1",
-          "seats": null
+          "seats": "45A, 45B, 45C",
+          "seating": {
+            "Sam": "45A",
+            "Emma": "45B",
+            "Everett": "45C"
+          },
+          "cabin": "ABC DEFG HJK"
         },
         {
           "flight": "CX812",
@@ -1918,11 +1901,17 @@
           "aircraft": "Airbus A350-1000",
           "from_terminal": "HKG Terminal 1",
           "to_terminal": "Logan Terminal E",
-          "seats": null
+          "seats": "46A, 46B, 46C",
+          "seating": {
+            "Everett": "46A",
+            "Emma": "46B",
+            "Sam": "46C"
+          },
+          "cabin": "ABC DEG HJK"
         }
       ],
       "baggage": "Each of us: 2 checked bags up to 23 kg (50 lb) each, plus 1 cabin bag up to 7 kg (15 lb). All free. On Jun 27 the 3-hour Hong Kong connection is on one ticket, so bags go straight through to Taipei.",
-      "seats_note": "Seats not picked yet. Regular seats are free on this fare (Manage Booking).",
+      "seats_note": "All seats confirmed Dec 23, all free regular seats. The girls are in the row right behind on every shared flight.",
       "rules": [
         {
           "label": "Free cancellation until",
@@ -1950,10 +1939,10 @@
         }
       ],
       "warnings": [
-        "Names on the ticket must match passports exactly.",
-        "Plan change: no Hong Kong night on the way out (straight on to Taipei Jun 27). The night in Hong Kong is now on the way home, Jul 10. The day-by-day plan below hasn't been updated yet."
+        "Names on the ticket must match passports exactly."
       ],
-      "manage_url": "https://www.cathaypacific.com/cx/en_US/manage-booking.html"
+      "manage_url": "https://www.cathaypacific.com/cx/en_US/manage-booking.html",
+      "free_cancel_until": "2026-12-24T12:02:00-05:00"
     },
     {
       "id": "cx-girls",
@@ -1988,7 +1977,12 @@
           "aircraft": "Airbus A350-1000",
           "from_terminal": "Logan Terminal E",
           "to_terminal": "HKG Terminal 1",
-          "seats": "48A, 48B"
+          "seats": "48A, 48B",
+          "seating": {
+            "Emmy": "48A",
+            "Maya": "48B"
+          },
+          "cabin": "ABC DEG HJK"
         },
         {
           "flight": "CX488",
@@ -2000,7 +1994,12 @@
           "aircraft": "Airbus A330-300",
           "from_terminal": "HKG Terminal 1",
           "to_terminal": "Taoyuan Terminal 1",
-          "seats": "46A, 46C"
+          "seats": "46A, 46C",
+          "seating": {
+            "Emmy": "46A",
+            "Maya": "46C"
+          },
+          "cabin": "AC DEFG HK"
         },
         {
           "flight": "CX565",
@@ -2012,7 +2011,12 @@
           "aircraft": "Boeing 777-300",
           "from_terminal": "Taoyuan Terminal 1",
           "to_terminal": "HKG Terminal 1",
-          "seats": "46A, 46B"
+          "seats": "46A, 46B",
+          "seating": {
+            "Emmy": "46A",
+            "Maya": "46B"
+          },
+          "cabin": "ABC DEFG HJK"
         },
         {
           "flight": "CX812",
@@ -2024,7 +2028,15 @@
           "aircraft": "Airbus A350-1000",
           "from_terminal": "HKG Terminal 1",
           "to_terminal": "Logan Terminal E",
-          "seats": "46A, 46B (46C for their mom)"
+          "seats": "46A, 46B (46C for their mom)",
+          "seating": {
+            "Emmy": "46A",
+            "Maya": "46B"
+          },
+          "saved_seat": {
+            "Mom": "46C"
+          },
+          "cabin": "ABC DEG HJK"
         }
       ],
       "baggage": "Each: 2 checked bags up to 23 kg (50 lb), plus 1 cabin bag up to 7 kg (15 lb). All free.",
@@ -2051,7 +2063,8 @@
         "Names on the ticket must match passports exactly.",
         "With us until Hong Kong on the evening of Jul 10 (land 9:10 PM), then two weeks with their mom; home Sat Jul 24."
       ],
-      "manage_url": "https://www.cathaypacific.com/cx/en_US/manage-booking.html"
+      "manage_url": "https://www.cathaypacific.com/cx/en_US/manage-booking.html",
+      "free_cancel_until": "2026-12-24T12:08:00-05:00"
     }
   ]
 }
