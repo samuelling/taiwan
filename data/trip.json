@@ -1891,9 +1891,9 @@
           "depart_local": "2027-06-27T08:00",
           "arrive_local": "2027-06-27T09:50",
           "duration": "1h 50m",
-          "aircraft": "",
-          "from_terminal": "",
-          "to_terminal": "",
+          "aircraft": "Airbus A330-300",
+          "from_terminal": "HKG Terminal 1",
+          "to_terminal": "Taoyuan Terminal 1",
           "seats": null
         },
         {
@@ -1959,8 +1959,99 @@
       "id": "cx-girls",
       "title": "Cathay flight booking: Emmy & Maya",
       "kind": "flight booking",
-      "status": "to book",
-      "note": "Same flights as ours out (CX811 Jun 26, CX488 Jun 27) and back to Hong Kong (CX565 Jul 10, landing 9:10 PM), then home Sat Jul 24 on CX812 with their mom. Essential fare was $4,229.58 for the two of them on Dec 23."
+      "status": "booked",
+      "booked_on": "2026-12-23",
+      "source": "Cathay booking confirmation, Dec 23, 2026 (emailed to Sam)",
+      "reference_note": "Booking reference is in Sam's email and the Cathay app. It is kept off this page on purpose: this site is public, and the reference plus our last name is enough to change or cancel the booking.",
+      "passengers": [
+        "Emmy",
+        "Maya"
+      ],
+      "fare": "Economy Essential",
+      "total_usd": 4229.58,
+      "fare_breakdown": [
+        {
+          "who": "Both girls",
+          "fare": 3148.0,
+          "carrier_surcharges": 742.4,
+          "taxes": 339.18
+        }
+      ],
+      "flights": [
+        {
+          "flight": "CX811",
+          "from": "BOS",
+          "to": "HKG",
+          "depart_local": "2027-06-26T01:45",
+          "arrive_local": "2027-06-27T05:00",
+          "duration": "15h 15m",
+          "aircraft": "Airbus A350-1000",
+          "from_terminal": "Logan Terminal E",
+          "to_terminal": "HKG Terminal 1",
+          "seats": "48A, 48B"
+        },
+        {
+          "flight": "CX488",
+          "from": "HKG",
+          "to": "TPE",
+          "depart_local": "2027-06-27T08:00",
+          "arrive_local": "2027-06-27T09:50",
+          "duration": "1h 50m",
+          "aircraft": "Airbus A330-300",
+          "from_terminal": "HKG Terminal 1",
+          "to_terminal": "Taoyuan Terminal 1",
+          "seats": "46A, 46C"
+        },
+        {
+          "flight": "CX565",
+          "from": "TPE",
+          "to": "HKG",
+          "depart_local": "2027-07-10T19:15",
+          "arrive_local": "2027-07-10T21:10",
+          "duration": "1h 55m",
+          "aircraft": "Boeing 777-300",
+          "from_terminal": "Taoyuan Terminal 1",
+          "to_terminal": "HKG Terminal 1",
+          "seats": "46A, 46B"
+        },
+        {
+          "flight": "CX812",
+          "from": "HKG",
+          "to": "BOS",
+          "depart_local": "2027-07-24T19:10",
+          "arrive_local": "2027-07-24T23:05",
+          "duration": "15h 55m",
+          "aircraft": "Airbus A350-1000",
+          "from_terminal": "HKG Terminal 1",
+          "to_terminal": "Logan Terminal E",
+          "seats": "46A, 46B (46C for their mom)"
+        }
+      ],
+      "baggage": "Each: 2 checked bags up to 23 kg (50 lb), plus 1 cabin bag up to 7 kg (15 lb). All free.",
+      "seats_note": "Regular seats, all free. On Jul 24 their mom books her own ticket and takes 46C beside them.",
+      "rules": [
+        {
+          "label": "Free cancellation until",
+          "value": "Thu Dec 24, 2026, 12:08 PM Boston time"
+        },
+        {
+          "label": "Change fee",
+          "value": "$150 per person, plus any fare difference"
+        },
+        {
+          "label": "Cancellation fee",
+          "value": "$250 per person"
+        },
+        {
+          "label": "No-show fee",
+          "value": "$250 per person"
+        }
+      ],
+      "warnings": [
+        "Names on the ticket must match passports exactly.",
+        "With us until Hong Kong on the evening of Jul 10 (land 9:10 PM), then two weeks with their mom; home Sat Jul 24."
+      ],
+      "manage_url": "https://www.cathaypacific.com/cx/en_US/manage-booking.html"
     }
   ]
 }
